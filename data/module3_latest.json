@@ -1,50 +1,58 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] 3 reasons why Nvidia's board is so hard to shake up",
-    "excerpt": "Yahoo Finance Executive Editor Brian Sozzi examines Nvidia's (NVDA) board members and breaks down why it's difficult to make a change. From the long t",
+    "title": "[英伟达] Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lea",
+    "excerpt": "Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers.",
     "author": "Yahoo",
-    "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=88186c000c0cc16cef31a266c3110c356487a50490ea4e1171e3f69e714f3b32"
+    "popularity": "🔥 25分钟前",
+    "link": "https://finnhub.io/api/news?id=bde4974c3daf06e51cc02042986cc2b30b4da5b422cedafa2af27888193e1e69"
   },
   {
     "source": "东财股吧",
-    "title": "【北约秘书长吕特】各成员国尚未就乌克兰入约达成共识",
-    "excerpt": "北约秘书长吕特12月1日在比利时布鲁塞尔表示，北约成员国目前尚未就乌克兰加入北约达成共识。吕特在北约外长会前举行的记者会上说，乌克兰加入北约的道路“不可逆转”，但北约成员国目前尚未就乌克兰入约达成一致。不过，他说，北约32个成员国一致认为，",
-    "author": "北约秘书长吕特",
+    "title": "【高盛的新AI交易策略】买入SpaceX芯片债务，卖出数据中心债券",
+    "excerpt": "高盛集团银行家正建议投资者买入其上个月协助承销的SpaceX相关芯片债券。他们辩称，与数据中心债务相比，这些票据在提供相似收益的同时，风险更低。在发送给资金经理的私人信息中，高盛的销售人员建议投资者在二级市场买入SpaceX的债务，同时卖出",
+    "author": "高盛的新AI交易策略",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,北约秘书长吕特.html"
+    "link": "https://guba.eastmoney.com/list,高盛的新AI交易策略.html"
   },
   {
     "source": "BABA·雪球",
     "title": "[阿里巴巴] Nvidia CEO Huang Says Company Has Complied With All Export Controls; H",
     "excerpt": "My responsibility is to explain my judgment, acknowledge those risks, and help the government make informed decisions &#39;America must win the global",
     "author": "Benzinga",
-    "popularity": "🔥 7小时前",
+    "popularity": "🔥 12小时前",
     "link": "https://finnhub.io/api/news?id=8c0005ffcdc5c00de35cb51784685867bfe26a6ddb9756c4aa8b77e0ba198ac7"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【美国利率未平仓合约显示】交易员押注美联储最快于2027年底降息",
+    "excerpt": "期权市场正在建立一笔巨额头寸，如果美联储最快在一年后（即2027年底）转向降息，该头寸将获得丰厚回报，尽管交易员们目前也在锁定对未来几个月加息的预期。这些大量交易集中在与担保隔夜融资利率（SOFR）挂钩的衍生品上，该利率紧密追踪央行的政策前",
+    "author": "美国利率未平仓合约显示",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,美国利率未平仓合约显示.html"
   },
   {
     "source": "NIO·WSB",
     "title": "[蔚来汽车] NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results",
     "excerpt": "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results",
     "author": "Fintel",
-    "popularity": "🔥 3小时前",
+    "popularity": "🔥 8小时前",
     "link": "https://finnhub.io/api/news?id=975939f1a2f6b3d1a31f87fc7c127753189e789d7bedc3d6d19416569644d896"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] NIO Sinks 7% on Weak Fourth-Quarter Outlook Despite Third-Quarter Earn",
-    "excerpt": "Key TakeawaysNIO shares fell 7% today on weak fourth-quarter revenue guidance, despite a third-quarter beat. The guidance implies December deliveries ",
+    "title": "[特斯拉] Is Jensen Huang Nvidia's biggest risk?",
+    "excerpt": "Wall Street just lived through its worst November since 2008. The Market Hang crew digs into why Nvidia's Jensen Huang saga is really a governance pro",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=3748252ac0611c913546c37cdc16ae948490975ccb5f90ca7467d680d5cbac58"
+    "popularity": "🔥 34分钟前",
+    "link": "https://finnhub.io/api/news?id=aff9868a80cb1d91af7574119dda1188a3ad14b5f1add41c3536e74f7eac48f9"
   },
   {
     "source": "BIDU·雪球",
     "title": "[百度] Nvidia CEO Huang Says Company Has Complied With All Export Controls; H",
     "excerpt": "My responsibility is to explain my judgment, acknowledge those risks, and help the government make informed decisions &#39;America must win the global",
     "author": "Benzinga",
-    "popularity": "🔥 7小时前",
+    "popularity": "🔥 12小时前",
     "link": "https://finnhub.io/api/news?id=8c0005ffcdc5c00de35cb51784685867bfe26a6ddb9756c4aa8b77e0ba198ac7"
   }
 ]
