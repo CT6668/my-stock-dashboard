@@ -1,90 +1,98 @@
 [
   {
-    "sector": "综合",
-    "title": "特朗普征询国防部长赫格塞思接替人选",
-    "summary": "特朗普已向身边盟友征询人选，考量由谁接替国防部长赫格塞思。候选人包括中央情报局局长约翰·拉特克利夫、佛罗里达州州长罗恩·德桑蒂斯，还有阿拉斯加州参议员丹·沙利文。特朗普此举表明，其清楚赫格塞思在国会不受欢迎，可能会成为他剩余两年任期施政的阻",
-    "source": "新浪财经",
-    "time": "今日",
-    "link": "https://finance.sina.com.cn/"
-  },
-  {
-    "sector": "人工智能",
-    "title": "12月3日隔夜要闻一览",
-    "summary": "12月3日隔夜要闻一览",
+    "sector": "科技",
+    "title": "恒生科技指数跌超1%，现报3504.660点；恒生指数现跌0.938%。",
+    "summary": "恒生科技指数跌超1%，现报3504.660点；恒生指数现跌0.938%。",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
     "sector": "综合",
-    "title": "微软宣布派发每股0.98美元的季度股息。",
-    "summary": "微软宣布派发每股0.98美元的季度股息。",
+    "title": "商品期货早盘收盘",
+    "summary": "钯连续涨9.03%，白银连续涨6.67%，铂连续涨5.09%，碳酸锂连续涨4.24%，锡连续涨2.74%。",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
     "sector": "综合",
-    "title": "委内瑞拉国家石油公司与Mastec Energy签署合作协议。",
-    "summary": "委内瑞拉国家石油公司与Mastec Energy签署合作协议。",
+    "title": "股指期货早盘收盘",
+    "summary": "中证1000指数期货连续涨1.11%， 沪深300指数期货连续跌0.20%， 中证500指数期货连续涨1.04%， 上证50指数期货连续跌0.37%。",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
     "sector": "综合",
-    "title": "美国中央情报局局长拉特克利夫和佛罗里达州州长德桑蒂斯等人被视为美国国防部长赫格塞思的潜在继任人选。",
-    "summary": "美国中央情报局局长拉特克利夫和佛罗里达州州长德桑蒂斯等人被视为美国国防部长赫格塞思的潜在继任人选。",
+    "title": "国债期货早盘收盘",
+    "summary": "30年期主力合约涨0.25%， 10年期主力合约涨0.02%， 5年期主力合约基本持平， 2年期主力合约跌0.02%。",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
     "sector": "综合",
-    "title": "美国总统特朗普正在征询人选，评估由谁接替五角大楼负责人赫格塞思。",
-    "summary": "美国总统特朗普正在征询人选，评估由谁接替五角大楼负责人赫格塞思。",
+    "title": "福德士河2030年前将部署超300台电动矿卡",
+    "summary": "12月3日，从福德士河获悉，公司在位于皮尔巴拉地区的艾利瓦纳矿区，揭晓了首台投入运营的电动矿卡。利勃海尔T 264电动矿卡搭载福德士河零碳业务团队开发的动力电池系统，设计载重最高可达240吨。这是预计于2027年年中投入运营的首批10台电动",
+    "source": "新浪财经",
+    "time": "今日",
+    "link": "https://finance.sina.com.cn/"
+  },
+  {
+    "sector": "政策",
+    "title": "印尼总统：我认为我们将出售政府拥有的酒店。",
+    "summary": "印尼总统：我认为我们将出售政府拥有的酒店。",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
     "sector": "综合",
-    "title": "空客直升机公司与斯洛伐克国家交通局签署协议，供应4架H135直升机。",
-    "summary": "空客直升机公司与斯洛伐克国家交通局签署协议，供应4架H135直升机。",
+    "title": "印尼总统：我们将关闭1000家国有企业，到明年仅保留70家国有企业。",
+    "summary": "印尼总统：我们将关闭1000家国有企业，到明年仅保留70家国有企业。",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
-    "sector": "人工智能",
-    "title": "OpenAI与Cowboy Labs商讨收购事宜",
-    "summary": "OpenAI与Cowboy Labs商讨收购事宜，该公司运营一个开发者AI智能体交易市场。Cowboy Labs于2025年11月成立，上月携500万美元种子轮融资对外亮相，主打AI智能体安全通信与数据存储服务。用户在平台调用智能体时，系统",
+    "sector": "金融",
+    "title": "中储股份子公司等拟联合竞买诚通保险经纪100%股权",
+    "summary": "中储股份（600787.SH）12月2日晚间公告，公司控股子公司中储智运科技股份有限公司拟与关联方中国物流集团有限公司、中国物流集团汽车供应链科技有限公司组成联合体，参与竞买北京诚通资本投资有限公司与泰格林纸集团股份有限公司共同在重庆联合产",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
-    "sector": "新能源汽车",
-    "title": "周四重要财经信息提醒（以下均为北京时间）",
-    "summary": "周四重要财经信息提醒（以下均为北京时间）",
+    "sector": "政策",
+    "title": "财政部有关负责人就“1+10”对话会答记者问",
+    "summary": "财政部有关负责人就“1+10”对话会有关情况答记者问时表示，展望未来，中国将沿着“十五五”规划确定的方向目标，坚持智能化、绿色化、融合化方向，加快建设现代化产业体系，推动高质量发展，稳扎稳打把宏伟蓝图转化为发展成效，继续为世界提供更多市场红",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
     "sector": "综合",
-    "title": "美国商务部长卢特尼克：你们想要公开听证会？我没有什么可隐瞒的。17号见！",
-    "summary": "美国商务部长卢特尼克：你们想要公开听证会？我没有什么可隐瞒的。17号见！",
+    "title": "日本公平交易委员会正依据反垄断法对Uber Eats展开调查。",
+    "summary": "日本公平交易委员会正依据反垄断法对Uber Eats展开调查。",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
+  },
+  {
+    "sector": "海外市场",
+    "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+    "summary": "The \"Mad Money\" host analyzed Berkshire Hathaway's equity portfolio in the wake of Warren Buffett's death.",
+    "source": "CNBC",
+    "time": "3小时前",
+    "link": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html"
   },
   {
     "sector": "人工智能",
     "title": "Why Boeing is rising again — and what could drive its next leg higher",
     "summary": "After a bruising stretch for the stock, it has started to dawn on investors \"that the orders are huge,\" Jim Cramer said.",
     "source": "CNBC",
-    "time": "1小时前",
+    "time": "6小时前",
     "link": "https://www.cnbc.com/investingclub/2026/12/02/why-boeing-is-rising-again-and-what-could-drive-its-next-leg-higher.html"
   },
   {
@@ -92,7 +100,7 @@
     "title": "A pullback gives us a chance to buy more of this rallying retail stock",
     "summary": "We thought we had missed our chance to get back in, but a little patience has paid off.",
     "source": "CNBC",
-    "time": "3小时前",
+    "time": "8小时前",
     "link": "https://www.cnbc.com/investingclub/2026/12/02/a-pullback-gives-us-a-chance-to-buy-more-of-this-rallying-retail-stock.html"
   },
   {
@@ -100,7 +108,7 @@
     "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters",
     "summary": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers  Reuters",
     "source": "Reuters",
-    "time": "5小时前",
+    "time": "9小时前",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5"
   },
   {
@@ -108,15 +116,7 @@
     "title": "3 questions Salesforce must answer to get its stock moving higher again",
     "summary": "Shares of the enterprise software giant are down 27% over the last three months. Here's how they can get back on track.",
     "source": "CNBC",
-    "time": "6小时前",
+    "time": "11小时前",
     "link": "https://www.cnbc.com/investingclub/2026/12/02/3-questions-salesforce-must-answer-to-get-its-stock-moving-higher-again.html"
-  },
-  {
-    "sector": "人工智能",
-    "title": "Zelenskiy, visiting troops, says Ukraine halted Russian advance on Zaporizhzhia - Reuters",
-    "summary": "Zelenskiy, visiting troops, says Ukraine halted Russian advance on Zaporizhzhia  Reuters",
-    "source": "Reuters",
-    "time": "7小时前",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2hXcmoyWFI1bWRSQk8yNnhlTVBEbXRNX1pZRFhvRnZ5clh2cHc5YUxGWjMzbERRamdLd0ppUFRIOVRnYXVHSGFzVlowLWYya3BMMzBpcFhlT2hzT0VDNUdBc1dLV253bGF5U2ZyclZ4cHA1aV94WTBXRUFraEFYNFdYY3ZkTW5tLS1EbVJLbEE5WWU2TVprZU9aTkdaMnAxSkkxd25McFQxbWEyQ3h5ajVjQjRQQW5TaUJmUzFieE8?oc=5"
   }
 ]
