@@ -1,35 +1,67 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Why Investors Punished Asana Stock Today",
-    "excerpt": "Its third-quarter profit was only in line with analyst expectations, and did not exceed them.",
+    "title": "[英伟达] Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
+    "excerpt": "Jensen Huang is set to face the Senate Banking Committee on Thursday in his first public testimony since returning as Nvidia CEO. Nvidia's shares fell",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=9bae3c7ecce1ff62852470ea67bd0610f68b3d26837b458848843787c0c9d52b"
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=fdd56d225d84c5f2167b4989140500377496ea1dbf269b1e721f1bcd9dcdb626"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【*ST雅博】参投产业基金清算完成 已收回全部回购款",
+    "excerpt": "*ST雅博公告称，公司此前参投的产业基金泉州永联一号创业投资合伙企业（有限合伙）已完成清算，清算后公司直接持有山东精工电子科技股份有限公司84.6253万股，占比0.9331%。截至公告披露日，精工电子已按回购约定全额回购公司所持股份，回购",
+    "author": "*ST雅博",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,*ST雅博.html"
   },
   {
     "source": "BABA·雪球",
     "title": "[阿里巴巴] China's Tech Giants Rethink Billions in Nvidia Spending After New US E",
     "excerpt": "Several top companies are considering shifting billions of dollars toward suppliers such as Huawei, Enflame and Cambricon, though manufacturing constr",
     "author": "Yahoo",
-    "popularity": "🔥 4小时前",
+    "popularity": "🔥 9小时前",
     "link": "https://finnhub.io/api/news?id=ddd30ea3a09d89688fa400a798e55d6349a987d023ad37df6bbb61b6f9b7ec9e"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【汇洲智能】股票交易异常波动 无应披露未披露重大事项",
+    "excerpt": "汇洲智能公告称，公司股票连续3个交易日（2026年12月1日、12月2日、12月3日）收盘价格跌幅偏离值累计超过20%，属于股票交易异常波动情形。经自查并向控股股东函证，公司前期披露信息无需补充更正，未发现对股价产生较大影响的未公开重大信息",
+    "author": "汇洲智能",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,汇洲智能.html"
   },
   {
     "source": "NIO·WSB",
     "title": "[蔚来汽车] NIO Stock Extends Selloff After ‘Weak’ Q3 Results: Analysts Flag Margi",
     "excerpt": "HSBC downgraded the stock to ‘Hold’ from ‘Buy’, citing the margin miss, softer Q4 guidance, and a weaker volume outlook as ES8 and ES9 demand normaliz",
     "author": "Yahoo",
-    "popularity": "🔥 9小时前",
+    "popularity": "🔥 14小时前",
     "link": "https://finnhub.io/api/news?id=f0be0ddbdb3179e123a8b5687c9957026b771a5e0f9b34c638dec853bae26121"
   },
   {
+    "source": "东财股吧",
+    "title": "【*ST皇庭】5%以上股东所持股份二次司法拍卖有进展",
+    "excerpt": "*ST皇庭公告称，公司5%以上股东皇庭产控持有的1.75亿股A股股份（占公司总股本14.78%）被深圳市中级人民法院二次司法拍卖，其中1.17亿股拍卖成交，5826.90万股因无人出价流拍。成交股份由梁春燕、毛树峰各竞得5826.90万股，",
+    "author": "*ST皇庭",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,*ST皇庭.html"
+  },
+  {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] 5 Best Battery Stocks to Buy According to Billionaires",
-    "excerpt": "Batteries were thought of as an EV story, but in 2026 they have become more of a power story. They have seen evolving sources of demand such as grid-s",
+    "title": "[特斯拉] Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year.",
+    "excerpt": "The AI-induced panic is overblown.",
     "author": "Yahoo",
-    "popularity": "🔥 3小时前",
-    "link": "https://finnhub.io/api/news?id=edb621378fb56fbf8badc5e424c3565aa687f50e8909b36c41043065722fcbeb"
+    "popularity": "🔥 5小时前",
+    "link": "https://finnhub.io/api/news?id=4b759e55677ff730eb6bf9ae605eb5e210f937be5f3583b14738916731debc6c"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【三峡旅游】2022年度业绩补偿诉讼二审判决落地",
+    "excerpt": "三峡旅游公告称，公司2022年度业绩补偿所涉诉讼收到宜昌市中级人民法院终审判决：撤销一审判决，裴道兵需于判决生效十日内交付公司股份11.41万股，公司以1元价格回购并注销，驳回公司其他诉讼请求。一审、二审案件受理费及保全费由双方按比例分担。",
+    "author": "三峡旅游",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,三峡旅游.html"
   },
   {
     "source": "BIDU·雪球",
