@@ -1,58 +1,42 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo A",
-    "excerpt": "Tech futures tumble as OpenAI news hits AI stocks after Anthropic and cybersecurity stocks soared. The jobs report looms.",
+    "title": "[英伟达] Stock Market Today: Dow Rises, Nasdaq Tumbles; OpenAI News Hits Anthro",
+    "excerpt": "The Dow Jones rose while the Nasdaq tumbled as AI stocks sold off on an OpenAI revenue report. November jobs data is due.",
     "author": "Yahoo",
-    "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=2f6a12fc8e11bfca8acf663ddd5d90f66e5af617faf389ffee51b8efd8db7c93"
-  },
-  {
-    "source": "东财股吧",
-    "title": "【富信科技】推进产品应用领域战略性调整，通信领域收入同比大增",
-    "excerpt": "富信科技在2026年第三季度业绩说明会上表示，目前，公司正积极推进产品应用领域的战略性调整，持续加大在通信、储能、汽车等高景气度领域的资源投入与市场开拓力度，业务重心正由消费电子领域向通信、储能、汽车等领域有序延展。公司目前收入主要以消费电",
-    "author": "富信科技",
-    "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,富信科技.html"
+    "popularity": "🔥 2小时前",
+    "link": "https://finnhub.io/api/news?id=3128586c8185c8f4e8d5cdb0aa6b0a10e07742cbaf4f763965a65da2d7d3e20f"
   },
   {
     "source": "BABA·雪球",
-    "title": "[阿里巴巴] Pentagon Official: “More Than 60% of Tokens” in America Run on Chinese",
-    "excerpt": "Key TakeawaysPentagon official Emil Michael says more than 60% of AI tokens used in America run on Chinese open models, as Amazon releases Ergo, a fre",
+    "title": "[阿里巴巴] Trump Calls Jensen Huang the “Babe Ruth” of Chips as Senators Grill Hi",
+    "excerpt": "Key TakeawaysPresident Trump called Jensen Huang the “Babe Ruth” of the chip industry during Huang’s Senate testimony and said the NVIDIA probe should",
     "author": "Yahoo",
-    "popularity": "🔥 8小时前",
-    "link": "https://finnhub.io/api/news?id=766078d7b7f73531df40bf76ff2434cab637194701e564c4345248beff28fde3"
-  },
-  {
-    "source": "东财股吧",
-    "title": "【华银电力】分布式光伏实际投资规模较小",
-    "excerpt": "华银电力在2026年第三季度业绩说明会上表示，目前公司分布式光伏实际投资规模较小，公司坚持效益优先，后续在优质用电场景上，将积极探索和产业伙伴合作开发的模式，合理控制资金投入、提升资本使用效率，平衡装机拓展与财务稳健。",
-    "author": "华银电力",
-    "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,华银电力.html"
+    "popularity": "🔥 3小时前",
+    "link": "https://finnhub.io/api/news?id=99307d9ab94cbf6e3f1d60d8f449d020a0df6a6827c21632a59bf0e7d21f65cf"
   },
   {
     "source": "NIO·WSB",
-    "title": "[蔚来汽车] Freedom Broker Upgrades NIO Inc. - Depositary Receipt to Buy from Hold",
-    "excerpt": "Freedom Broker Upgrades NIO Inc. - Depositary Receipt to Buy from Hold",
-    "author": "Fintel",
-    "popularity": "🔥 4小时前",
-    "link": "https://finnhub.io/api/news?id=1741c8dd107dda01c7c264c2f66ac9db5d2154a7270bc1874bb4d12c8403afd1"
+    "title": "[蔚来汽车] Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stoc",
+    "excerpt": "Analysts upgraded Micron, Meta and Nio on valuation, growth and risk-reward.",
+    "author": "Yahoo",
+    "popularity": "🔥 5小时前",
+    "link": "https://finnhub.io/api/news?id=49b7828114fecace4b9984c39f7c10eeb84eb70da938a7ce66e13a797585cd19"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a F",
-    "excerpt": "Elon Musk took a dig at tech YouTuber Marques Brownlee’s head-shaving bet on Thursday as the Tesla Inc. (NASDAQ:TSLA) CEO confirmed selling “a few” Cy",
+    "title": "[特斯拉] Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Ga",
+    "excerpt": "The updates are efforts to settle long-standing questions about the development of Tesla's self-driving software.",
     "author": "Yahoo",
-    "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=b1ba6b26b21a521738243b51f6e455b5bd6d0810b983dc015bdd352535306fcb"
+    "popularity": "🔥 2小时前",
+    "link": "https://finnhub.io/api/news?id=70288514229eff8c5ab69d320c081e3a92a09cd128288cee63593afb8688585b"
   },
   {
     "source": "BIDU·雪球",
     "title": "[百度] Uber & Motional Launch Las Vegas Autonomous Rides: A New Milestone",
     "excerpt": "Uber and Motional have launched driverless Las Vegas rides, adding a new milestone to their partnership as autonomous ride-hailing expands.",
     "author": "Yahoo",
-    "popularity": "🔥 13小时前",
+    "popularity": "🔥 1天前",
     "link": "https://finnhub.io/api/news?id=642608513c3fabc6cee3152876de79f0bccac52f8889c5acd86f35e5f02395f4"
   }
 ]
