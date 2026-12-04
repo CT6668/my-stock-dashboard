@@ -1,50 +1,58 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] 4 Monthly Dividend Stocks to Buy That Yield 5% to 10%",
-    "excerpt": "Realty Income, EPR Properties, Main Street, and Gladstone are all reliable income plays.",
+    "title": "[英伟达] Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo A",
+    "excerpt": "Tech futures tumble as OpenAI news hits AI stocks after Anthropic and cybersecurity stocks soared. The jobs report looms.",
     "author": "Yahoo",
     "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=38bf3e18d7556ea5cba49990bba90273c8ab6fc26bac8c52290ebae537ecf174"
+    "link": "https://finnhub.io/api/news?id=2f6a12fc8e11bfca8acf663ddd5d90f66e5af617faf389ffee51b8efd8db7c93"
   },
   {
     "source": "东财股吧",
-    "title": "【BCI公布手机周销量】荣耀安卓销量第一，华为、苹果总榜前二",
-    "excerpt": "权威数据机构BCI发布的今年第48周国内智能手机市场统计快报显示，荣耀以15.1%份额位居安卓品牌第一，整体排名第三，华为含星芒、苹果分列总榜前二。安卓方面，OPPO、小米分别以13.5%、12.1%的份额位列第二、第三位。",
-    "author": "BCI公布手机周销量",
+    "title": "【富信科技】推进产品应用领域战略性调整，通信领域收入同比大增",
+    "excerpt": "富信科技在2026年第三季度业绩说明会上表示，目前，公司正积极推进产品应用领域的战略性调整，持续加大在通信、储能、汽车等高景气度领域的资源投入与市场开拓力度，业务重心正由消费电子领域向通信、储能、汽车等领域有序延展。公司目前收入主要以消费电",
+    "author": "富信科技",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,BCI公布手机周销量.html"
+    "link": "https://guba.eastmoney.com/list,富信科技.html"
   },
   {
     "source": "BABA·雪球",
-    "title": "[阿里巴巴] 'Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used ",
-    "excerpt": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-    "author": "Benzinga",
-    "popularity": "🔥 18小时前",
-    "link": "https://finnhub.io/api/news?id=8e12e2883c2022688cf1803000993642c825f7fb7fa02c38de1fe1c2466acf3a"
+    "title": "[阿里巴巴] Pentagon Official: “More Than 60% of Tokens” in America Run on Chinese",
+    "excerpt": "Key TakeawaysPentagon official Emil Michael says more than 60% of AI tokens used in America run on Chinese open models, as Amazon releases Ergo, a fre",
+    "author": "Yahoo",
+    "popularity": "🔥 8小时前",
+    "link": "https://finnhub.io/api/news?id=766078d7b7f73531df40bf76ff2434cab637194701e564c4345248beff28fde3"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【华银电力】分布式光伏实际投资规模较小",
+    "excerpt": "华银电力在2026年第三季度业绩说明会上表示，目前公司分布式光伏实际投资规模较小，公司坚持效益优先，后续在优质用电场景上，将积极探索和产业伙伴合作开发的模式，合理控制资金投入、提升资本使用效率，平衡装机拓展与财务稳健。",
+    "author": "华银电力",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,华银电力.html"
   },
   {
     "source": "NIO·WSB",
     "title": "[蔚来汽车] Freedom Broker Upgrades NIO Inc. - Depositary Receipt to Buy from Hold",
     "excerpt": "Freedom Broker Upgrades NIO Inc. - Depositary Receipt to Buy from Hold",
     "author": "Fintel",
-    "popularity": "🔥 1小时前",
+    "popularity": "🔥 4小时前",
     "link": "https://finnhub.io/api/news?id=1741c8dd107dda01c7c264c2f66ac9db5d2154a7270bc1874bb4d12c8403afd1"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] No Rush On Tesla Cybercab Sales Until Remote Tools Are Ready To Get It",
-    "excerpt": "“The reason we're a little bit slow on, say, selling Cybercab is that there's no steering wheel and pedals. If it gets in a jam, there's not an easy m",
+    "title": "[特斯拉] Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a F",
+    "excerpt": "Elon Musk took a dig at tech YouTuber Marques Brownlee’s head-shaving bet on Thursday as the Tesla Inc. (NASDAQ:TSLA) CEO confirmed selling “a few” Cy",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=7bcd5f611a0f927f9e0c0e01482582b7b995ee6730bc91ff49566e7c543cedc6"
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=b1ba6b26b21a521738243b51f6e455b5bd6d0810b983dc015bdd352535306fcb"
   },
   {
     "source": "BIDU·雪球",
     "title": "[百度] Uber & Motional Launch Las Vegas Autonomous Rides: A New Milestone",
     "excerpt": "Uber and Motional have launched driverless Las Vegas rides, adding a new milestone to their partnership as autonomous ride-hailing expands.",
     "author": "Yahoo",
-    "popularity": "🔥 10小时前",
+    "popularity": "🔥 13小时前",
     "link": "https://finnhub.io/api/news?id=642608513c3fabc6cee3152876de79f0bccac52f8889c5acd86f35e5f02395f4"
   }
 ]
