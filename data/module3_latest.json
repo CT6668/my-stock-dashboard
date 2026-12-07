@@ -1,42 +1,66 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Stock Market Today: Dow Rises, Nasdaq Tumbles; OpenAI News Hits Anthro",
-    "excerpt": "The Dow Jones rose while the Nasdaq tumbled as AI stocks sold off on an OpenAI revenue report. November jobs data is due.",
-    "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=3128586c8185c8f4e8d5cdb0aa6b0a10e07742cbaf4f763965a65da2d7d3e20f"
+    "title": "[英伟达] NVIDIA CORP (NASDAQ:NVDA) Looks Like a Decent Value Stock Backed by Qu",
+    "excerpt": "NVIDIA pairs a cheap-looking valuation with elite profitability and strong growth, but slowing momentum and cyclical risks may limit upside.",
+    "author": "ChartMill",
+    "popularity": "🔥 53分钟前",
+    "link": "https://finnhub.io/api/news?id=b3784e35e59dddbcbbd51f72e9304a3eb2c86ab0ed6230065d0a014c73febac6"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【华菱线缆】拟发行可转债购买安徽三竹35%股权并募资",
+    "excerpt": "华菱线缆公告称，公司拟通过发行可转换公司债券向吴根红、江源购买其合计持有的安徽三竹智能科技有限公司35%股权，交易作价9163.00万元，全部以可转债支付；同时向华菱津杉（天津）产业投资基金合伙企业（有限合伙）发行股份募集配套资金。本次交易",
+    "author": "华菱线缆",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,华菱线缆.html"
   },
   {
     "source": "BABA·雪球",
-    "title": "[阿里巴巴] Trump Calls Jensen Huang the “Babe Ruth” of Chips as Senators Grill Hi",
-    "excerpt": "Key TakeawaysPresident Trump called Jensen Huang the “Babe Ruth” of the chip industry during Huang’s Senate testimony and said the NVIDIA probe should",
+    "title": "[阿里巴巴] Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of ",
+    "excerpt": "Key TakeawaysAlibaba’s free Qwen4-35B-A3B model matched Anthropic’s Claude Sonnet 5. 5 on DualEntry’s accounting benchmark, at $0.",
     "author": "Yahoo",
-    "popularity": "🔥 3小时前",
-    "link": "https://finnhub.io/api/news?id=99307d9ab94cbf6e3f1d60d8f449d020a0df6a6827c21632a59bf0e7d21f65cf"
+    "popularity": "🔥 12小时前",
+    "link": "https://finnhub.io/api/news?id=2777921b0355cb9559a546677a2409ddf35d388ca46c96bd6ca1f42bfd941240"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【中国石化】12月7日回购538.6万股H股",
+    "excerpt": "中国石化公告称，公司于2026年12月7日通过港交所回购538.6万股H股，回购价格区间为每股4.42港元至4.47港元，合计支付2398.33万港元，所回购股份拟用于注销。本次回购系根据2026年5月13日股东会授予的回购授权实施，该授权",
+    "author": "中国石化",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,中国石化.html"
   },
   {
     "source": "NIO·WSB",
-    "title": "[蔚来汽车] Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stoc",
-    "excerpt": "Analysts upgraded Micron, Meta and Nio on valuation, growth and risk-reward.",
+    "title": "[蔚来汽车] NIO Stock And BYD Shares In Focus As China EV Tariffs Reshape Exports",
+    "excerpt": "Global headlines keep circling the same fault line: rising U.S. tariffs on Chinese new-energy exports are reshaping where capital and factories go nex",
     "author": "Yahoo",
-    "popularity": "🔥 5小时前",
-    "link": "https://finnhub.io/api/news?id=49b7828114fecace4b9984c39f7c10eeb84eb70da938a7ce66e13a797585cd19"
+    "popularity": "🔥 12小时前",
+    "link": "https://finnhub.io/api/news?id=676f04d53f9b4cec399760558e360d3f772c84049e81b6eb612e34ce3d02aedb"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【工商银行】2026年第五期无固定期限资本债券发行完毕",
+    "excerpt": "工商银行公告称，经相关监管机构批准，公司2026年无固定期限资本债券（第五期）（债券通）已于近日在全国银行间债券市场发行完毕。本期债券于2026年12月3日簿记建档，12月7日完成发行，发行规模200亿元，前5年票面利率为1.86%，每5年",
+    "author": "工商银行",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,工商银行.html"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Ga",
-    "excerpt": "The updates are efforts to settle long-standing questions about the development of Tesla's self-driving software.",
+    "title": "[特斯拉] Musk Says the World Makes “Around 20 Gigawatts of AI Chips” a Year. He",
+    "excerpt": "Key TakeawaysElon Musk estimates global AI chip production at 20 to 25 gigawatts in 2026, while Terafab targets one terawatt annually, creating signif",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=70288514229eff8c5ab69d320c081e3a92a09cd128288cee63593afb8688585b"
+    "popularity": "🔥 4小时前",
+    "link": "https://finnhub.io/api/news?id=fe223cc592997c902af16bd2485d6f99951401c48a0e08d1dc027c9fec92c3d3"
   },
   {
-    "source": "BIDU·雪球",
-    "title": "[百度] Uber & Motional Launch Las Vegas Autonomous Rides: A New Milestone",
-    "excerpt": "Uber and Motional have launched driverless Las Vegas rides, adding a new milestone to their partnership as autonomous ride-hailing expands.",
-    "author": "Yahoo",
-    "popularity": "🔥 1天前",
-    "link": "https://finnhub.io/api/news?id=642608513c3fabc6cee3152876de79f0bccac52f8889c5acd86f35e5f02395f4"
+    "source": "东财股吧",
+    "title": "【吉宏股份】拟回购3000万元至5000万元A股股份",
+    "excerpt": "吉宏股份公告，公司第六届董事会第十次会议审议通过回购A股股份议案，拟使用不低于3000万元且不高于5000万元自有资金或自筹资金回购部分已发行A股股票，用于后期实施员工持股计划、股权激励计划或可转换公司债券转股，回购期限自董事会审议通过之日",
+    "author": "吉宏股份",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,吉宏股份.html"
   }
 ]
