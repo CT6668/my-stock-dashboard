@@ -1,42 +1,74 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Nvidia Shares Keep Plunging on Huang Scandals. The Company is Now Look",
-    "excerpt": "Nvidia has tasked executive recruitment and leadership advisory firm Russell Reynolds Associates with finding the right person for the role.",
-    "author": "Yahoo",
-    "popularity": "🔥 57分钟前",
-    "link": "https://finnhub.io/api/news?id=e60001458e3550c23637f4c92ae516cdcbcc173a7c63050f886f52201aaacffa"
+    "title": "[英伟达] Stock Market Today: Nvidia's (NVDA) Slide Deepens and Tesla (TSLA) Los",
+    "excerpt": "A fresh wave of chip selling pushed the Nasdaq down 1.5% as Nvidia's governance troubles deepened. Tesla tumbled after merger talks with SpaceX collap",
+    "author": "ChartMill",
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=d1892178b68cb5400bc0674bf874bb39e700c78c47067507543b5c355334bc51"
   },
   {
     "source": "东财股吧",
-    "title": "【联合国机构】也门粮食危机加剧 8月初以来近40万人流离失所",
-    "excerpt": "当地时间12月7日，联合国人道主义事务协调厅发布警告称，也门粮食安全形势持续恶化。世界粮食计划署数据显示，政府控制区粮食消费状况已连续第七个月恶化，10月近四分之三家庭无法满足最低食品需求。（央视新闻）",
-    "author": "联合国机构",
+    "title": "【越秀资本】董事会通过2027年度不超过130亿元综合授信额度",
+    "excerpt": "越秀资本公告，公司第十一届董事会第四次会议审议通过多项议案，包括申请2027年度综合授信额度不超过人民币或等值人民币130亿元、2027年度日常关联交易预计、2027年度对外担保额度预计、公司及控股子公司发行债券及资产证券化产品、全资子公司",
+    "author": "越秀资本",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,联合国机构.html"
+    "link": "https://guba.eastmoney.com/list,越秀资本.html"
   },
   {
     "source": "BABA·雪球",
-    "title": "[阿里巴巴] Jensen Huang’s Senate Grilling Felt Like “America’s Jack Ma Moment,” p",
-    "excerpt": "Key TakeawaysSequoia partner Shaun Maguire compared Jensen Huang’s Dec. 3 Senate hearing to China’s crackdown on Jack Ma, and Nvidia now trades at 9.",
+    "title": "[阿里巴巴] fal Launches Alibaba's HappyWan AI Video Model",
+    "excerpt": "fal, the generative media platform for developers, today made HappyWan available on its platform. HappyWan is the newest AI video model from Alibaba a",
     "author": "Yahoo",
-    "popularity": "🔥 15小时前",
-    "link": "https://finnhub.io/api/news?id=7741a91163531cb53dd8445799a79062f92681ba9e70b357910cb4c680ec0ff7"
+    "popularity": "🔥 16小时前",
+    "link": "https://finnhub.io/api/news?id=ec015e2ec0afe02a3ad60203b0d523ef41a289178c7a241775efe93878395a0c"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【友阿股份】控股股东转让股份签署补充协议 调整转让价",
+    "excerpt": "友阿股份公告称，控股股东友阿控股与上海勤学堂签署《股票转让合同之补充合同（四）》，调整此前拟转让的6984.81万股（占总股本5.01%）公司股份相关条款：转让价格由3.02元/股调整为4.36元/股，转让总价款调整为3.05亿元；标的股份",
+    "author": "友阿股份",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,友阿股份.html"
   },
   {
     "source": "NIO·WSB",
     "title": "[蔚来汽车] EV Company News For The Month Of November 2026",
     "excerpt": "Global EV sales rose 8% year over year in October to a 32% share; November updates include BYD topping 500,000 NEV sales and Leapmotor's record 111,82",
     "author": "SeekingAlpha",
-    "popularity": "🔥 13小时前",
+    "popularity": "🔥 1天前",
     "link": "https://finnhub.io/api/news?id=a7b2b05b07aee7b8dc08466a03455ff1ea84c3a79d9b4a1ff0cc038b2c4687e8"
   },
   {
+    "source": "东财股吧",
+    "title": "【统计显示】台湾连续7个月突破通胀警戒线",
+    "excerpt": "台湾当局“主计总处”8日公布，台湾11月消费者物价指数（CPI）年增2.53%，连续7个月超过通胀警戒线。 据“主计总处”统计，11月扣除蔬果、能源后的核心CPI年增2.31%。累计今年前11个月，CPI平均年增率达2.04%，核心CPI则",
+    "author": "统计显示",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,统计显示.html"
+  },
+  {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] RoboStrategy investment principal says Solana opens his robotics fund ",
-    "excerpt": "Jack Pearson, investment principal at RoboStrategy, says the best robotics companies are private and that his Nasdaq-listed fund, now tokenized on Sol",
-    "author": "Yahoo",
-    "popularity": "🔥 55分钟前",
-    "link": "https://finnhub.io/api/news?id=6181a03c7de94b42eb09f950d535052b5aeacd46e2ccdeb5354c9de2011ac824"
+    "title": "[特斯拉] Stock Market Today: Nvidia's (NVDA) Slide Deepens and Tesla (TSLA) Los",
+    "excerpt": "A fresh wave of chip selling pushed the Nasdaq down 1.5% as Nvidia's governance troubles deepened. Tesla tumbled after merger talks with SpaceX collap",
+    "author": "ChartMill",
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=d1892178b68cb5400bc0674bf874bb39e700c78c47067507543b5c355334bc51"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【皇氏集团】控股股东黄嘉棣拟提供不超5000万元无息借款",
+    "excerpt": "皇氏集团公告，公司第七届董事会第二十一次会议审议通过《关于控股股东向公司提供无息借款暨关联交易的议案》，控股股东黄嘉棣拟向公司及其控股子公司提供无息借款，额度不超过人民币5000万元，期限自审议通过之日起不超过12个月，无需提供担保。该关联",
+    "author": "皇氏集团",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,皇氏集团.html"
+  },
+  {
+    "source": "BIDU·雪球",
+    "title": "[百度] Baidu: Margin Pressure Is Not A Dealbreaker",
+    "excerpt": "The bull case for Baidu: cloud revenue rose 94% to RMB 8.2 billion, against 22% lower ad sales and AI margin pressure, with $41+ billion in cash.",
+    "author": "SeekingAlpha",
+    "popularity": "🔥 6小时前",
+    "link": "https://finnhub.io/api/news?id=c92b165087a1ae2ef9738e56fe10c9f240ecc752abddb6d16e3642f616920c9f"
   }
 ]
