@@ -1,42 +1,58 @@
 [
   {
+    "source": "NVDA·Reddit",
+    "title": "[英伟达] Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil P",
+    "excerpt": "The Dow Jones index rises Friday as oil prices plunge. Anthropic stock rallies premarket Friday.",
+    "author": "Yahoo",
+    "popularity": "🔥 46分钟前",
+    "link": "https://finnhub.io/api/news?id=0aed740e03fbfe56139950315104f53bfc3c45af7de1b70f6042f95b4408f3cf"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【CFTC】截至12月8日当周 COMEX黄金投机者将净多头头寸增加9,409份合约",
+    "excerpt": "据美国商品期货交易委员会（CFTC），截至12月8日当周，COMEX黄金投机者将净多头头寸增加9,409份合约，至101,971份合约。COMEX白银投机者将净空头头寸增加2,169份合约，至4,839份合约。COMEX铜投机者将净多头头寸",
+    "author": "CFTC",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,CFTC.html"
+  },
+  {
+    "source": "BABA·雪球",
+    "title": "[阿里巴巴] Reported Earlier, 'MiniMax Says New AI Model Surprisingly Adept at Cry",
+    "excerpt": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
+    "author": "Benzinga",
+    "popularity": "🔥 15小时前",
+    "link": "https://finnhub.io/api/news?id=62bed4883509a22d4945a7bee070f97f94e1af0531782155a2e191e901504d9d"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【也门胡塞武装】沙特空袭萨达监狱致28死23伤",
+    "excerpt": "也门胡塞武装11日说，沙特阿拉伯当日空袭也门北部萨达省萨达市一座监狱，造成至少28人死亡、23人受伤。 胡塞武装控制的马西拉电视台当天报道说，遇袭监狱关押约90名囚犯，目前“已找到28具遇难者遗体，23名伤者已被转移”。报道称，搜救工作仍在",
+    "author": "也门胡塞武装",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,也门胡塞武装.html"
+  },
+  {
     "source": "NIO·WSB",
     "title": "[蔚来汽车] The AI Boom Is Great for Nvidia. For Nio? Not So Much.",
     "excerpt": "Nio has done a remarkable job holding its margins steady amid a brutal price war in China's EV market, but the boom in AI is testing the automaker's m",
     "author": "Yahoo",
-    "popularity": "🔥 4小时前",
+    "popularity": "🔥 8小时前",
     "link": "https://finnhub.io/api/news?id=3520c32c65e24973343ee7c9263c76537398366c4dafc628ae894a689fba7b3c"
   },
   {
-    "source": "东财股吧",
-    "title": "【富国银行首次覆盖特斯拉】人形机器人增长潜力已较充分反映在股价中",
-    "excerpt": "富国银行分析师Ken Gawrelski首次覆盖特斯拉，给予中性评级及345美元目标价。该行认为，特斯拉在具身智能领域具备规模化优势，但其两大新兴业务的商业化前景存在明显差异。 富国银行看好Robotaxi相较于传统网约车及其他自动驾驶服务",
-    "author": "富国银行首次覆盖特斯拉",
-    "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,富国银行首次覆盖特斯拉.html"
-  },
-  {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Sell Tesla Above $350: Why Musk’s Delayed Optimus Timeline Leaves a $2",
-    "excerpt": "The SpaceX merger is off, and Tesla now has to bankroll its robot ambitions alone. Musk keeps pushing Optimus deadlines back while the bills pile up, ",
+    "title": "[特斯拉] Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to ",
+    "excerpt": "With the SpaceX deal off, Tesla has to stand on its own. A little math shows how much of its current market cap rests on businesses that barely exist ",
     "author": "Yahoo",
-    "popularity": "🔥 45分钟前",
-    "link": "https://finnhub.io/api/news?id=8c4c0325d868e39c4d265eff57b41c94cb67c8b9f67c3d2791813e657f4ee05d"
-  },
-  {
-    "source": "东财股吧",
-    "title": "【富国银行首次覆盖特斯拉】人形机器人增长潜力已较充分反映在股价中",
-    "excerpt": "12月11日，富国银行分析师Ken Gawrelski首次覆盖特斯拉，给予中性评级及345美元目标价。该行认为，特斯拉在具身智能领域具备规模化优势，但其两大新兴业务的商业化前景存在明显差异。",
-    "author": "富国银行首次覆盖特斯拉",
-    "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,富国银行首次覆盖特斯拉.html"
+    "popularity": "🔥 39分钟前",
+    "link": "https://finnhub.io/api/news?id=969d3a33cda93ac6c5f530bf05c07b27fb933113e27db060bb6e66b5a3760b56"
   },
   {
     "source": "BIDU·雪球",
     "title": "[百度] Baidu (BIDU) Stock May Be Reasonable Despite Its First Cash Dividend",
     "excerpt": "Baidu stock has had a tough run this year, and that slump puts a bright spotlight on a simple question for investors who still follow the story. Is th",
     "author": "Yahoo",
-    "popularity": "🔥 6小时前",
+    "popularity": "🔥 10小时前",
     "link": "https://finnhub.io/api/news?id=d9b3cb3126937fb38077a8c1a0adc800fa422182900dd95e5ae4439005749118"
   }
 ]
