@@ -1,58 +1,42 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Stock Market Today: Nasdaq Ticks Higher After Market Sell-Off As Oil P",
-    "excerpt": "The Dow Jones index rises Friday as oil prices plunge. Anthropic stock rallies premarket Friday.",
+    "title": "[英伟达] Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, ",
+    "excerpt": "The stock market bounced but remains damaged. Anthropic, Meta lead stocks in buy areas. Oracle, Micron earnings loom.",
     "author": "Yahoo",
-    "popularity": "🔥 46分钟前",
-    "link": "https://finnhub.io/api/news?id=0aed740e03fbfe56139950315104f53bfc3c45af7de1b70f6042f95b4408f3cf"
-  },
-  {
-    "source": "东财股吧",
-    "title": "【CFTC】截至12月8日当周 COMEX黄金投机者将净多头头寸增加9,409份合约",
-    "excerpt": "据美国商品期货交易委员会（CFTC），截至12月8日当周，COMEX黄金投机者将净多头头寸增加9,409份合约，至101,971份合约。COMEX白银投机者将净空头头寸增加2,169份合约，至4,839份合约。COMEX铜投机者将净多头头寸",
-    "author": "CFTC",
-    "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,CFTC.html"
+    "popularity": "🔥 30分钟前",
+    "link": "https://finnhub.io/api/news?id=510c30d0ddcba06c3f06d43ed53835d913f22fbe8c68c1facffbe32a65eb3962"
   },
   {
     "source": "BABA·雪球",
     "title": "[阿里巴巴] Reported Earlier, 'MiniMax Says New AI Model Surprisingly Adept at Cry",
     "excerpt": "https://www.bloomberg.com/news/articles/2026-12-11/minimax-says-new-ai-model-surprisingly-adept-at-cryptography",
     "author": "Benzinga",
-    "popularity": "🔥 15小时前",
+    "popularity": "🔥 19小时前",
     "link": "https://finnhub.io/api/news?id=62bed4883509a22d4945a7bee070f97f94e1af0531782155a2e191e901504d9d"
-  },
-  {
-    "source": "东财股吧",
-    "title": "【也门胡塞武装】沙特空袭萨达监狱致28死23伤",
-    "excerpt": "也门胡塞武装11日说，沙特阿拉伯当日空袭也门北部萨达省萨达市一座监狱，造成至少28人死亡、23人受伤。 胡塞武装控制的马西拉电视台当天报道说，遇袭监狱关押约90名囚犯，目前“已找到28具遇难者遗体，23名伤者已被转移”。报道称，搜救工作仍在",
-    "author": "也门胡塞武装",
-    "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,也门胡塞武装.html"
   },
   {
     "source": "NIO·WSB",
     "title": "[蔚来汽车] The AI Boom Is Great for Nvidia. For Nio? Not So Much.",
     "excerpt": "Nio has done a remarkable job holding its margins steady amid a brutal price war in China's EV market, but the boom in AI is testing the automaker's m",
     "author": "Yahoo",
-    "popularity": "🔥 8小时前",
+    "popularity": "🔥 12小时前",
     "link": "https://finnhub.io/api/news?id=3520c32c65e24973343ee7c9263c76537398366c4dafc628ae894a689fba7b3c"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to ",
-    "excerpt": "With the SpaceX deal off, Tesla has to stand on its own. A little math shows how much of its current market cap rests on businesses that barely exist ",
+    "title": "[特斯拉] Tesla Stock Just Lost Its Upside. Can Robotaxis Fill the Gap?",
+    "excerpt": "Without a Space Exploration Technologies buyout premium, Tesla's share price has to rely on its own potential.",
     "author": "Yahoo",
-    "popularity": "🔥 39分钟前",
-    "link": "https://finnhub.io/api/news?id=969d3a33cda93ac6c5f530bf05c07b27fb933113e27db060bb6e66b5a3760b56"
+    "popularity": "🔥 2小时前",
+    "link": "https://finnhub.io/api/news?id=e42228b7db9425ed42b3a6295f3b38e5b9b6b3972155d67a561551c54e05dbb7"
   },
   {
     "source": "BIDU·雪球",
-    "title": "[百度] Baidu (BIDU) Stock May Be Reasonable Despite Its First Cash Dividend",
-    "excerpt": "Baidu stock has had a tough run this year, and that slump puts a bright spotlight on a simple question for investors who still follow the story. Is th",
+    "title": "[百度] Caught Out By Baidu's 59% Fall? Here's What The Bears Saw",
+    "excerpt": "Baidu has packed 2026 with headlines, from expanding Apollo Go into new cities to unveiling fresh ERNIE models and pushing deeper into AI infrastructu",
     "author": "Yahoo",
-    "popularity": "🔥 10小时前",
-    "link": "https://finnhub.io/api/news?id=d9b3cb3126937fb38077a8c1a0adc800fa422182900dd95e5ae4439005749118"
+    "popularity": "🔥 3小时前",
+    "link": "https://finnhub.io/api/news?id=1e63432bd59e34ee02827aee4a1479e38269081dc221fbc1de1e3d70ff9a6763"
   }
 ]
