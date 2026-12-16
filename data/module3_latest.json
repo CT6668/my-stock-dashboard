@@ -1,66 +1,74 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Nvidia stock hits lowest level since May 2025",
-    "excerpt": "Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 billion in vendor financing disclosed by Oracle (ORCL) in its l",
+    "title": "[英伟达] U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
+    "excerpt": "Investing.com-- U.S. stock index futures fell on Tuesday evening, remaining largely depressed as fears of rising interest rates and persistent losses ",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=8f25ed1b313657b1896ace954a8633a30930b213920c37198d1116a8aa63f2e7"
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=61d6b299cc1aaea1f87c6d868d3fba50970c929f3dd9cceabb8bc64d26464f8a"
   },
   {
     "source": "东财股吧",
-    "title": "【华联控股】拟终止收购加拿大公司Argentum Lithium S.A.100%股份的事项",
-    "excerpt": "华联控股(000036)12月16日公告，此前公告，公司拟收购加拿大公司Argentum Lithium S.A.100%股份，从而获得Arizaro项目80%的权益。12月15日，公司收到智利锂业（卖方）函告：加拿大外资审查主管部门（FI",
-    "author": "华联控股",
+    "title": "【税务数据显示】1-11月我国职工医保费收入同比增长6.9%，缴费人数稳中有升",
+    "excerpt": "国家税务总局最新数据显示，今年1-11月，我国职工基本医疗保险缴费收入2.22万亿元，同比增长6.9%；职工缴费人数达2.75亿人，同比增长1.6%。",
+    "author": "税务数据显示",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,华联控股.html"
+    "link": "https://guba.eastmoney.com/list,税务数据显示.html"
   },
   {
     "source": "BABA·雪球",
-    "title": "[阿里巴巴] Nvidia Halts AI Chip Shipments to China as US Scrutiny Mounts",
-    "excerpt": "The suspension threatens Nvidia's efforts to maintain its presence in the Chinese artificial intelligence market.",
+    "title": "[阿里巴巴] Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
+    "excerpt": "Nvidia (NASDAQ: $NVDA), the world's largest maker of artificial intelligence chips, has quietly suspended shipm...",
     "author": "Yahoo",
-    "popularity": "🔥 12小时前",
-    "link": "https://finnhub.io/api/news?id=f794c9ed8d5fc38a614677a22da78d6187665d870074276b0561063affa29ec6"
+    "popularity": "🔥 4小时前",
+    "link": "https://finnhub.io/api/news?id=df71ece80863dc2b12dd38176ff51c84b3b94ea4c78a2bcbfc98ce5d80dc66aa"
   },
   {
     "source": "东财股吧",
-    "title": "【华泰证券家电板块2027年度展望】跨越周期，成长兑现",
-    "excerpt": "华泰证券认为，2027年家电板块的投资逻辑将逐步转向盈利能力修复与成长业务兑现。传统家电方面，内销虽仍面临补贴退坡压力，但低基数、存量换新需求及海外业务增长有望支撑经营企稳，原材料成本及汇率压力若有所缓和，或进一步打开盈利修复空间。科技消费",
-    "author": "华泰证券家电板块2027年度展望",
+    "title": "【字节跳动CEO梁汝波】视频生成占字节所有生成token比例为1.4%",
+    "excerpt": "在2026火山引擎原动力大会，字节跳动CEO梁汝波回应此前备受关注的“视频生成消耗高”的问题。他表示，字节跳动所有生成的Token中，视频生成Token占比是1.4%。“我不知道是不是对于很多人来说都很意外，它的比例其实是很低的。”",
+    "author": "字节跳动CEO梁汝波",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,华泰证券家电板块2027年度展望.html"
+    "link": "https://guba.eastmoney.com/list,字节跳动CEO梁汝波.html"
   },
   {
     "source": "NIO·WSB",
-    "title": "[蔚来汽车] Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Be",
-    "excerpt": "Key TakeawaysTesla rose 5% today after adding four Latin American countries to its FSD rollout and China to its list of FSD subscription markets. A sh",
+    "title": "[蔚来汽车] NIO (NIO) Could Be 68% Below Fair Value On China EV Subsidy Hopes",
+    "excerpt": "NIO (NYSE:NIO) caught fresh attention after Chinese electric vehicle stocks rallied on policy hopes related to extended subsidies and a large tax reba",
     "author": "Yahoo",
-    "popularity": "🔥 1天前",
-    "link": "https://finnhub.io/api/news?id=c567449f0a96e77cad1536f65a25ecc0da77a7354ed37264a725bc071485add2"
+    "popularity": "🔥 2小时前",
+    "link": "https://finnhub.io/api/news?id=57fb1661347781eaa4ab0204f40e0010b019766a1af32c5d81c44d7f90dc65fd"
   },
   {
     "source": "东财股吧",
-    "title": "【华泰证券】维持看好零售韧性较好且存量销售模式日益成熟的涂料及人造板板块",
-    "excerpt": "华泰证券表示，维持看好二手成交带动的存量重装零售需求，但建材总体需求企稳或在2028年，维持看好零售韧性较好且存量销售模式日益成熟的涂料及人造板板块。相较于需求短周期的不确定性，板块供给出清进入深水区，2026年上半年板块样本企业资本开支/",
-    "author": "华泰证券",
+    "title": "【字节跳动梁汝波】飞书、豆包工作合计企业客户ARR超65亿元",
+    "excerpt": "12月16日，字节跳动CEO梁汝波在火山引擎FORCE原动力大会上披露，飞书和豆包工作合计企业客户年度经常性收入（ARR）达65亿元以上。其中豆包工作上线不足四个月，日活跃用户突破1200万。",
+    "author": "字节跳动梁汝波",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,华泰证券.html"
+    "link": "https://guba.eastmoney.com/list,字节跳动梁汝波.html"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Eu",
-    "excerpt": "Key TakeawaysEU member states voted to approve Tesla’s supervised FSD, and the European Commission plans to adopt its decision in January. To earn $1 ",
+    "title": "[特斯拉] The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 20",
+    "excerpt": "The stock movement after the merger deal fell apart gives investors insight into which is the better buy.",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=f15ad81caeb7669475137fc035ab7a26a960e0aa69b960814f35b17dc9360bfb"
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=a6c09a31cbab22927a7bf1f22a95888f4c5a6e47bbd20ac1d0ab086bed538595"
   },
   {
     "source": "东财股吧",
-    "title": "【中国工程机械工业协会】11月销售各类平地机721台 同比增长10.9%",
-    "excerpt": "据中国工程机械工业协会对平地机主要制造企业统计，2026年11月销售各类平地机721台，同比增长10.9%。其中：国内销量77台，同比下降30.6%；出口644台，同比增长19.5%。2026年1-11月，共销售平地机8843台，同比增长1",
-    "author": "中国工程机械工业协会",
+    "title": "【主力资金】寒武纪净卖出超8亿",
+    "excerpt": "截至目前，今日主力资金净流出144.61亿；净流入半导体设备、半导体设备、谷歌概念等板块，其中半导体设备板块净流入11.27亿；净流出转融券标的、融资融券、政府控股等板块，其中转融券标的板块净流出124.85亿。",
+    "author": "主力资金",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,中国工程机械工业协会.html"
+    "link": "https://guba.eastmoney.com/list,主力资金.html"
+  },
+  {
+    "source": "BIDU·雪球",
+    "title": "[百度] What Citi Is Watching at Baidu (BIDU) After a Weak Run",
+    "excerpt": "We just published a list of the 10 AI Stocks to Buy on the Dip and Baidu, Inc. (NASDAQ:BIDU) ranked 9th on this list. Worries about how the AI buildou",
+    "author": "Yahoo",
+    "popularity": "🔥 9小时前",
+    "link": "https://finnhub.io/api/news?id=310aa510bac30d5c915c9449dbbe44889f4b633643fdcbd1497c21cc80273a6f"
   }
 ]
