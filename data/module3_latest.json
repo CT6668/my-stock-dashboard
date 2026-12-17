@@ -1,51 +1,67 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Prediction: This Will Be the Worst-Performing Magnificent Seven Stock ",
-    "excerpt": "The Magnificent Seven is underperforming the market this year, but one of the seven stocks has been a big winner.",
+    "title": "[英伟达] Renewed AI optimism boosts stocks; Micron to report - what’s moving ma",
+    "excerpt": "Investing.com - U.S. stock futures advance on Thursday, after a slew of deals reinvigorated the artificial intelligence trade. Micron is slated to rep",
     "author": "Yahoo",
     "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=3b8bee79470e52ce84a7caeb98f4189b97ee8ea47108553a62e3619525094cd2"
+    "link": "https://finnhub.io/api/news?id=b654fba07a8c18972b70aacbbe7464948a2c2cdd9c69509f3cc64b1d44de7a91"
   },
   {
     "source": "东财股吧",
-    "title": "【日本交易所集团首席执行官】正商讨组建交易时长研讨小组",
-    "excerpt": "日本交易所集团首席执行官在周四例行记者会上表示，集团考虑成立专门小组，研讨是否延长交易时间，相关细节尚未敲定。小组的成立时间与成员名单均未确定。如果能够提升日本股票投资者的交易便利度，日本交易所集团将研讨包括晚间时段在内的交易时间延长方案。",
-    "author": "日本交易所集团首席执行官",
+    "title": "【九典制药】前三季度外用制剂收入8.06亿元 同比降34.8%",
+    "excerpt": "九典制药公告称，2026年前三季度外用制剂整体收入8.06亿元，同比下降34.8%。洛索洛芬钠凝胶贴膏受集采降价影响，收入降幅好于预期；酮洛芬凝胶贴膏收入与销量均实现较快增长；代温灸膏呈逐步放量态势。氟比洛芬凝胶贴膏于2026年7月上市，尚",
+    "author": "九典制药",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,日本交易所集团首席执行官.html"
+    "link": "https://guba.eastmoney.com/list,九典制药.html"
   },
   {
     "source": "BABA·雪球",
     "title": "[阿里巴巴] Kuaishou's Kling hits 45-second AI video, six days after Alibaba",
     "excerpt": "Kling 4.5 Preview adds longer clips and cheaper drafts. The bigger story is a price war that already pushed OpenAI out of the market.",
     "author": "Yahoo",
-    "popularity": "🔥 3小时前",
+    "popularity": "🔥 6小时前",
     "link": "https://finnhub.io/api/news?id=649a6f75bf4b99f95a4da84909724196acf6660206734be05ad89c089c40638c"
   },
   {
     "source": "东财股吧",
-    "title": "【昆仑万维】公司算力相关情况请以公司公告为准",
-    "excerpt": "有投资者在互动平台向昆仑万维（300418.SZ）提问，既然有自己的艾捷科芯AI芯片，现在外围芯片算力全面封锁了，公司是否考虑在国内用自己的卡建设算力集群对外出租算力？12月17日，公司回答表示，公司算力相关情况请以公司公告为准。",
-    "author": "昆仑万维",
+    "title": "【公牛集团】拟回购注销18.57万股限制性股票",
+    "excerpt": "公牛集团公告称，因42名激励对象离职失去激励资格，公司将对其持有的已获授但尚未解除限售的限制性股票合计185,668股进行回购注销，预计2026年12月22日完成注销。本次回购注销完成后，剩余股权激励限制性股票3,096,986股，公司总股",
+    "author": "公牛集团",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,昆仑万维.html"
+    "link": "https://guba.eastmoney.com/list,公牛集团.html"
   },
   {
     "source": "NIO·WSB",
     "title": "[蔚来汽车] BYD Frets Over Possible New UK Tariffs On Chinese EVs",
     "excerpt": "Tesla rival BYD grew its business this year almost entirely on the back of exports to markets outside of its native China.",
     "author": "Yahoo",
-    "popularity": "🔥 16小时前",
+    "popularity": "🔥 19小时前",
     "link": "https://finnhub.io/api/news?id=aa9f8301c3c4e481782dbf63952729132859ca8da6621442b10b00ef7849635d"
   },
   {
+    "source": "东财股吧",
+    "title": "【*ST三房】下属子公司签署PET及PTA委托加工协议",
+    "excerpt": "*ST三房公告称，公司下属子公司兴业塑化、兴佳新材料、海伦石化与万凯新材下属子公司锦恒成供应签署PET及PTA委托加工年度框架协议，锦恒成供应委托上述子公司生产PET瓶片及PTA，预计PET瓶片委托加工量不超100万吨，PTA委托加工量不超",
+    "author": "*ST三房",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,*ST三房.html"
+  },
+  {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Prediction: This Will Be the Worst-Performing Magnificent Seven Stock ",
-    "excerpt": "The Magnificent Seven is underperforming the market this year, but one of the seven stocks has been a big winner.",
+    "title": "[特斯拉] Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dum",
+    "excerpt": "Elon Musk revisited Charlie Munger’s Tesla “dumb idea” comment and BYD stake.",
     "author": "Yahoo",
     "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=3b8bee79470e52ce84a7caeb98f4189b97ee8ea47108553a62e3619525094cd2"
+    "link": "https://finnhub.io/api/news?id=3657d324ff7cc6e5078d3b4620d32aed1fd760acb4b1b60c8528f38cb932d43b"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【东方创业】2026年中期每股派发现金红利0.024元",
+    "excerpt": "东方创业公告称，公司实施2026年中期权益分派，以总股本8.61亿股为基数，每股派发现金红利0.024元（含税），合计派发现金红利2065.24万元（含税）。股权登记日为2026年12月25日，除权（息）日及现金红利发放日均为2026年12",
+    "author": "东方创业",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,东方创业.html"
   },
   {
     "source": "BIDU·雪球",
