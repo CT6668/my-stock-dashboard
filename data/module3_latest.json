@@ -1,42 +1,58 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
-    "excerpt": "Coinbase (NASDAQ: $COIN) is expanding its tokenized stock offering with 11 investment funds from BlackRock (NYSE: $...",
+    "title": "[英伟达] Prediction: This Will Be the Worst-Performing Magnificent Seven Stock ",
+    "excerpt": "The Magnificent Seven is underperforming the market this year, but one of the seven stocks has been a big winner.",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=655f20f7c119636ffd2ce73c99a80b1d389684515467794394cde9ff3db2c380"
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=3b8bee79470e52ce84a7caeb98f4189b97ee8ea47108553a62e3619525094cd2"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【日本交易所集团首席执行官】正商讨组建交易时长研讨小组",
+    "excerpt": "日本交易所集团首席执行官在周四例行记者会上表示，集团考虑成立专门小组，研讨是否延长交易时间，相关细节尚未敲定。小组的成立时间与成员名单均未确定。如果能够提升日本股票投资者的交易便利度，日本交易所集团将研讨包括晚间时段在内的交易时间延长方案。",
+    "author": "日本交易所集团首席执行官",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,日本交易所集团首席执行官.html"
   },
   {
     "source": "BABA·雪球",
-    "title": "[阿里巴巴] AliExpress Outlines Corrective Measures To Terminate Breaches Of The D",
-    "excerpt": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
-    "author": "Benzinga",
-    "popularity": "🔥 8小时前",
-    "link": "https://finnhub.io/api/news?id=b593ee3ecf1aa503b34875cad69609c9918852c1c0c541a393ceda07bac91a9b"
+    "title": "[阿里巴巴] Kuaishou's Kling hits 45-second AI video, six days after Alibaba",
+    "excerpt": "Kling 4.5 Preview adds longer clips and cheaper drafts. The bigger story is a price war that already pushed OpenAI out of the market.",
+    "author": "Yahoo",
+    "popularity": "🔥 3小时前",
+    "link": "https://finnhub.io/api/news?id=649a6f75bf4b99f95a4da84909724196acf6660206734be05ad89c089c40638c"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【昆仑万维】公司算力相关情况请以公司公告为准",
+    "excerpt": "有投资者在互动平台向昆仑万维（300418.SZ）提问，既然有自己的艾捷科芯AI芯片，现在外围芯片算力全面封锁了，公司是否考虑在国内用自己的卡建设算力集群对外出租算力？12月17日，公司回答表示，公司算力相关情况请以公司公告为准。",
+    "author": "昆仑万维",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,昆仑万维.html"
   },
   {
     "source": "NIO·WSB",
-    "title": "[蔚来汽车] NIO (NIO) Could Be 68% Below Fair Value On China EV Subsidy Hopes",
-    "excerpt": "NIO (NYSE:NIO) caught fresh attention after Chinese electric vehicle stocks rallied on policy hopes related to extended subsidies and a large tax reba",
+    "title": "[蔚来汽车] BYD Frets Over Possible New UK Tariffs On Chinese EVs",
+    "excerpt": "Tesla rival BYD grew its business this year almost entirely on the back of exports to markets outside of its native China.",
     "author": "Yahoo",
-    "popularity": "🔥 17小时前",
-    "link": "https://finnhub.io/api/news?id=57fb1661347781eaa4ab0204f40e0010b019766a1af32c5d81c44d7f90dc65fd"
+    "popularity": "🔥 16小时前",
+    "link": "https://finnhub.io/api/news?id=aa9f8301c3c4e481782dbf63952729132859ca8da6621442b10b00ef7849635d"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Will Bill Ford Come Back As Ford CEO?",
-    "excerpt": "Ford's stock has stumbled for five years, its footprint has shrunk to one market, and the family holds all the voting power. With options running thin",
+    "title": "[特斯拉] Prediction: This Will Be the Worst-Performing Magnificent Seven Stock ",
+    "excerpt": "The Magnificent Seven is underperforming the market this year, but one of the seven stocks has been a big winner.",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=e25ce6b1d951a3de60ab96e01cf2e84cb82dc04812460fa9c40011758a538e02"
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=3b8bee79470e52ce84a7caeb98f4189b97ee8ea47108553a62e3619525094cd2"
   },
   {
     "source": "BIDU·雪球",
     "title": "[百度] Reported Earlier, 'Trump says U.S. willing to export more chips to Chi",
     "excerpt": "https://english.news.cn/20261216/1f8fc6d3e30642b1bacd2bdd45ca2200/c.html",
     "author": "Benzinga",
-    "popularity": "🔥 11小时前",
+    "popularity": "🔥 1天前",
     "link": "https://finnhub.io/api/news?id=954f5aa1d88e591142642b8f099d9c0c80098c87e4420c2ab8f61c75ac19d0af"
   }
 ]
