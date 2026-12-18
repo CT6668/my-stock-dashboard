@@ -1,42 +1,58 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Raym",
-    "excerpt": "Apollo Global Management partner and Yahoo Chairman Reed Rayman sits down with Yahoo Finance Executive Editor Brian Sozzi to break down the money prob",
+    "title": "[英伟达] Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Retu",
+    "excerpt": "S3 Partners founder Bob Sloan believes short covering could fuel further rallies as bearish investors buy back shares to lock in profits.",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=0bba0607e0a7f3e46099a23e1411c752d5b7e51bf4a46ccfb75350cd3cd03522"
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=2f782f60ba867ac9aef5a8b91cdbf0f51ff7eeadc9ea1c44d3177079224700c0"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【海南金融监管局】封关以来，境外贷款、EF账户、跨境资产管理试点三项指标全面提速",
+    "excerpt": "海南自由贸易港全岛封关运作启动一年来，跨境资金流动显著提速，金融开放与风险防控同步推进。近日，海南金融监管局向上证报记者介绍，封关后境外贷款、EF账户、跨境资产管理试点三项指标全面提速，金融监管体系针对性调整，跨境资金流动监测预警和穿透式监",
+    "author": "海南金融监管局",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,海南金融监管局.html"
   },
   {
     "source": "BABA·雪球",
-    "title": "[阿里巴巴] 'China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK H",
-    "excerpt": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
-    "author": "Benzinga",
-    "popularity": "🔥 4小时前",
-    "link": "https://finnhub.io/api/news?id=6931444a8af12c955c6dc6d852b33d710bf72d05cd4715933d7470a56da019ac"
+    "title": "[阿里巴巴] Washington Is Restricting China's Access To Nvidia Chips. Alibaba And ",
+    "excerpt": "Alibaba and Tencent are reportedly exploring access to advanced AI computing power through US data centers as Washington tightens semiconductor export",
+    "author": "Yahoo",
+    "popularity": "🔥 11小时前",
+    "link": "https://finnhub.io/api/news?id=2fa70418b36fb71f8e6126fe931f1b52303b76ef08986701249e14248b74b338"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【中国人民银行海南省分行】海南自贸港金融开放政策从制度设计走向企业账本",
+    "excerpt": "2025年12月18日，海南自由贸易港正式启动全岛封关运作，迈出我国高水平对外开放的关键一步。一年过去，金融政策是否真正落到了企业的账本上，跨境资金流动是否更加顺畅，境外投资者是否找到了进入中国市场的新通道？记者近日专访了中国人民银行海南省",
+    "author": "中国人民银行海南省分行",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,中国人民银行海南省分行.html"
   },
   {
     "source": "NIO·WSB",
-    "title": "[蔚来汽车] BYD Frets Over Possible New UK Tariffs On Chinese EVs",
-    "excerpt": "Tesla rival BYD grew its business this year almost entirely on the back of exports to markets outside of its native China.",
+    "title": "[蔚来汽车] Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or Mo",
+    "excerpt": "Rocket Lab, NIO, and Joby Aviation could bounce back in the near future.",
     "author": "Yahoo",
-    "popularity": "🔥 23小时前",
-    "link": "https://finnhub.io/api/news?id=aa9f8301c3c4e481782dbf63952729132859ca8da6621442b10b00ef7849635d"
+    "popularity": "🔥 9小时前",
+    "link": "https://finnhub.io/api/news?id=c438b036f960f822a160ac6205f5240b835583b603aea78ba4305ae7755b148a"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Latest News In Energy Transition - Solar Innovations Power Europe's Ma",
-    "excerpt": "SmartFlower Solar has announced the installation of five solar energy systems at two of Europe's major transportation infrastructure projects, emphasi",
+    "title": "[特斯拉] Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why",
+    "excerpt": "After years of underdelivering, Tesla is finally set to aggressively ramp up its robotaxi service in 2027.",
     "author": "Yahoo",
-    "popularity": "🔥 2小时前",
-    "link": "https://finnhub.io/api/news?id=d2ca04d787e05c6845d74c670b2207e15618ddc2336616e4c38981aafa6bb646"
+    "popularity": "🔥 4小时前",
+    "link": "https://finnhub.io/api/news?id=f28128161cd47e6c083c5170738095c9a68b7dca7b9b92c5fff6aecb6e4b2690"
   },
   {
     "source": "BIDU·雪球",
-    "title": "[百度] 'China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK H",
-    "excerpt": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
-    "author": "Benzinga",
-    "popularity": "🔥 4小时前",
-    "link": "https://finnhub.io/api/news?id=6931444a8af12c955c6dc6d852b33d710bf72d05cd4715933d7470a56da019ac"
+    "title": "[百度] Lutnick Swore He Never Knew Trump Was Trading Nvidia Stock as Commerce",
+    "excerpt": "Four companies on the Pentagon's Chinese military list got licenses to buy Nvidia's H200 chips. A senator asked one pointed question about the preside",
+    "author": "Yahoo",
+    "popularity": "🔥 13小时前",
+    "link": "https://finnhub.io/api/news?id=35f3986b47503a38a4b5aa83a254b9c5e2b73962eaa9efdca9f4b5370c3d0408"
   }
 ]
