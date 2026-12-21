@@ -1,42 +1,50 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises",
-    "excerpt": "Investing.com - Technology stocks edged down on Friday, as renewed optimism around the artificial intelligence trade moderated following disappointing",
+    "title": "[英伟达] ‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How",
+    "excerpt": "Eisman warned that an AI-driven credit crunch could trigger a recession and a deeper consumer crisis.",
     "author": "Yahoo",
     "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=352a5f6c59a592117dce991c2c1ca194378600e41012d70b4c2afbab67d1fc23"
+    "link": "https://finnhub.io/api/news?id=1e737fe1ce1acdb526dd7c042f85e889e53153c4fa408d1a3a39502b8c154a0b"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【维信诺执行副总裁徐凤英】ViP技术有望通过差异化拓展高附加值产品",
+    "excerpt": "12月20日，维信诺搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮，公司执行副总裁徐凤英在接受记者采访时表示，当前，消费电子行业承受的压力一方面来自内存等产业变化对终端需求的影响，另一方面是过去显示技术差异化不够明显，导致产品同",
+    "author": "维信诺执行副总裁徐凤英",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,维信诺执行副总裁徐凤英.html"
   },
   {
     "source": "BABA·雪球",
-    "title": "[阿里巴巴] Bessent: “H200s, or Anything Below That, We Will Sell to the Chinese.”",
-    "excerpt": "Key TakeawaysTreasury Secretary Scott Bessent said the US will sell China Nvidia’s H200 and anything less advanced. He expects that line to rise as Nv",
+    "title": "[阿里巴巴] Hong Kong’s IPO boom stalls as more than 600 companies await listings",
+    "excerpt": "Investing.com -- Hong Kong’s initial public offering market is losing momentum as falling stock valuations, weakening artificial intelligence sentimen",
     "author": "Yahoo",
-    "popularity": "🔥 6小时前",
-    "link": "https://finnhub.io/api/news?id=0d031472f20b4dd58877d6674d7811566e6682a88dde2ba09e602fd276341063"
+    "popularity": "🔥 1天前",
+    "link": "https://finnhub.io/api/news?id=ad6e9b6457067263d0110ea12fee52b1f99f7e77d6259e80611e27bd5e3e9b4d"
   },
   {
     "source": "NIO·WSB",
-    "title": "[蔚来汽车] Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or Mo",
-    "excerpt": "Rocket Lab, NIO, and Joby Aviation could bounce back in the near future.",
+    "title": "[蔚来汽车] Nio's Cheapest Electric Vehicle Is Doing Something Unexpected -- and I",
+    "excerpt": "Nio faces a conundrum in increasing sales through sub-brands without watering down its premium namesake brand -- which is what makes Firefly's recent ",
     "author": "Yahoo",
-    "popularity": "🔥 16小时前",
-    "link": "https://finnhub.io/api/news?id=c438b036f960f822a160ac6205f5240b835583b603aea78ba4305ae7755b148a"
+    "popularity": "🔥 1天前",
+    "link": "https://finnhub.io/api/news?id=2625245a87c54496db2bc0feaf8b777c0eea384b12d28cee0777f5e14f08355c"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadsi",
-    "excerpt": "Tesla's Robotaxi Safety Questions Grow After 15 Crash Reports and Latest Cybercab Wreck",
+    "title": "[特斯拉] 'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's De",
+    "excerpt": "Nvidia Corp. (NASDAQ:NVDA) has backed the growing backlash against Anthropic PBC’s (NASDAQ:ANT) decision to restrict external research access to futur",
     "author": "Yahoo",
-    "popularity": "🔥 26分钟前",
-    "link": "https://finnhub.io/api/news?id=162b925c8c739460a7f3acc880a8a781d6fed858208042b15f3a30464cc094b8"
+    "popularity": "🔥 1小时前",
+    "link": "https://finnhub.io/api/news?id=5b7e6744a5ab32a99bab96e55142e85309552a3fe686cf5e4a6b44272dfc3633"
   },
   {
     "source": "BIDU·雪球",
-    "title": "[百度] Lutnick Swore He Never Knew Trump Was Trading Nvidia Stock as Commerce",
-    "excerpt": "Four companies on the Pentagon's Chinese military list got licenses to buy Nvidia's H200 chips. A senator asked one pointed question about the preside",
-    "author": "Yahoo",
-    "popularity": "🔥 20小时前",
-    "link": "https://finnhub.io/api/news?id=35f3986b47503a38a4b5aa83a254b9c5e2b73962eaa9efdca9f4b5370c3d0408"
+    "title": "[百度] 'Nvidia is making AI cloud providers police their customers’ customer,",
+    "excerpt": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+    "author": "Benzinga",
+    "popularity": "🔥 2天前",
+    "link": "https://finnhub.io/api/news?id=1aefba3905925594059cebcd9ffecc59dbc918b60a41d825e1a1225908636d58"
   }
 ]
