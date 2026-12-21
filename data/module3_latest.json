@@ -1,19 +1,19 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] ‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How",
-    "excerpt": "Eisman warned that an AI-driven credit crunch could trigger a recession and a deeper consumer crisis.",
+    "title": "[英伟达] Senate passes AI chip export controls; OpenAI halts model - what’s mov",
+    "excerpt": "Investing.com - Futures linked to the main U.S. stock indices point higher on Monday, suggesting an upbeat start to a trading week that could see thin",
     "author": "Yahoo",
-    "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=1e737fe1ce1acdb526dd7c042f85e889e53153c4fa408d1a3a39502b8c154a0b"
+    "popularity": "🔥 2小时前",
+    "link": "https://finnhub.io/api/news?id=bbf84827be58d879e592c92467becb4b9a784f69c239aee0832572403699fa99"
   },
   {
     "source": "东财股吧",
-    "title": "【维信诺执行副总裁徐凤英】ViP技术有望通过差异化拓展高附加值产品",
-    "excerpt": "12月20日，维信诺搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮，公司执行副总裁徐凤英在接受记者采访时表示，当前，消费电子行业承受的压力一方面来自内存等产业变化对终端需求的影响，另一方面是过去显示技术差异化不够明显，导致产品同",
-    "author": "维信诺执行副总裁徐凤英",
+    "title": "【英唐智控】拟斥5000万-1亿元回购公司股份",
+    "excerpt": "英唐智控公告称，公司拟通过集中竞价交易方式回购A股股份，回购资金总额不低于5000万元且不超过1亿元，资金来源为自有或自筹资金，回购价格不超过14.18元/股。按回购上限测算，预计回购705.22万股，约占总股本0.62%；按下限测算，预计",
+    "author": "英唐智控",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,维信诺执行副总裁徐凤英.html"
+    "link": "https://guba.eastmoney.com/list,英唐智控.html"
   },
   {
     "source": "BABA·雪球",
@@ -24,6 +24,14 @@
     "link": "https://finnhub.io/api/news?id=ad6e9b6457067263d0110ea12fee52b1f99f7e77d6259e80611e27bd5e3e9b4d"
   },
   {
+    "source": "东财股吧",
+    "title": "【黄山谷捷】拟使用不超2.5亿元闲置募集资金进行现金管理",
+    "excerpt": "黄山谷捷公告称，公司董事会审议通过议案，拟使用不超过2.5亿元（单日最高余额，含本数）的闲置募集资金进行现金管理，使用期限自前次募集资金现金管理授权到期之日起12个月内有效，额度内资金可循环滚动使用。投资品种为安全性高、流动性好的保本型投资",
+    "author": "黄山谷捷",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,黄山谷捷.html"
+  },
+  {
     "source": "NIO·WSB",
     "title": "[蔚来汽车] Nio's Cheapest Electric Vehicle Is Doing Something Unexpected -- and I",
     "excerpt": "Nio faces a conundrum in increasing sales through sub-brands without watering down its premium namesake brand -- which is what makes Firefly's recent ",
@@ -32,19 +40,35 @@
     "link": "https://finnhub.io/api/news?id=2625245a87c54496db2bc0feaf8b777c0eea384b12d28cee0777f5e14f08355c"
   },
   {
+    "source": "东财股吧",
+    "title": "【汇宇制药】两款产品获荷兰法国西班牙上市许可",
+    "excerpt": "汇宇制药公告称，公司子公司Seacross (Europe) Pharma Ltd.近期收到荷兰、法国、西班牙相关药监部门核准签发的注射用米卡芬净钠、左乙拉西坦注射用浓溶液的上市许可。其中注射用米卡芬净钠获荷兰、法国上市许可，左乙拉西坦注射",
+    "author": "汇宇制药",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,汇宇制药.html"
+  },
+  {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] 'Trying to Restrict Research Confuses Us': Nvidia Slams Anthropic's De",
-    "excerpt": "Nvidia Corp. (NASDAQ:NVDA) has backed the growing backlash against Anthropic PBC’s (NASDAQ:ANT) decision to restrict external research access to futur",
+    "title": "[特斯拉] Retail Therapy — Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOO",
+    "excerpt": "Used-car beats, a European green light and a collectibles upgrade lifted some consumer names, while a weak outlook, price rise and a cooling housing m",
     "author": "Yahoo",
-    "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=5b7e6744a5ab32a99bab96e55142e85309552a3fe686cf5e4a6b44272dfc3633"
+    "popularity": "🔥 2小时前",
+    "link": "https://finnhub.io/api/news?id=07153eaf1e44def27f37cd9675c677f44e0b3f56618031f6f9d90d4a419b22f0"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【圣湘生物】拟出资4150.4万元与关联方共同投资吉诺卫，持股2.0417%",
+    "excerpt": "圣湘生物公告，公司拟与关联方湖南金芙蓉圣湘生物股权投资基金合伙企业（有限合伙）等其他投资人共同投资吉诺卫（河北）生物科技有限公司，公司拟以自有资金合计出资4150.4万元，其中3200万元认购新增注册资本，950.4万元受让南京行健科技合伙",
+    "author": "圣湘生物",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,圣湘生物.html"
   },
   {
     "source": "BIDU·雪球",
     "title": "[百度] 'Nvidia is making AI cloud providers police their customers’ customer,",
     "excerpt": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
     "author": "Benzinga",
-    "popularity": "🔥 2天前",
+    "popularity": "🔥 3天前",
     "link": "https://finnhub.io/api/news?id=1aefba3905925594059cebcd9ffecc59dbc918b60a41d825e1a1225908636d58"
   }
 ]
