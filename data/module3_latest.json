@@ -1,42 +1,58 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] Anthropic stock sinks 10% on its first day in the Nasdaq-100",
-    "excerpt": "Anthropic stock fell on Monday, putting shares on track for their worst day since going public last month.",
+    "title": "[英伟达] Caught Out By NVIDIA's Fall? Here's What Bears Saw",
+    "excerpt": "On the surface, NVIDIA’s story over the period looked reassuring. Quarterly figures on record showed revenue at US$115.8b and net income at US$65.3b, ",
     "author": "Yahoo",
-    "popularity": "🔥 53分钟前",
-    "link": "https://finnhub.io/api/news?id=114a861d6d0c1b17c0fddb770a64cb11c54993cc08a6b8dfe203ab4e07ecca2f"
+    "popularity": "🔥 2小时前",
+    "link": "https://finnhub.io/api/news?id=ff8c7fbf4c23192e725cb6921009b02a49b9a761ead49c851533a0f0cb82792d"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【安永汤哲辉】A+H已成为港股IPO市场核心增量 三类企业适配",
+    "excerpt": "“A+H更应被看作与企业全球化进程相匹配的选择，而不是一个普适的融资解法。”近日，安永大中华区审计服务市场联席主管合伙人汤哲辉在接受上证报记者采访时作出上述判断。安永数据显示，预计2026年港股IPO数量与募资额均创近五年新高；A+H股以4",
+    "author": "安永汤哲辉",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,安永汤哲辉.html"
   },
   {
     "source": "BABA·雪球",
-    "title": "[阿里巴巴] Why Is Alibaba Stock Surging Monday?",
-    "excerpt": "Alibaba stock rises 3% premarket as Asian tech rallies and investors weigh Ant Group&#39;s new Shanghai Disney payments deal.",
-    "author": "Benzinga",
-    "popularity": "🔥 6小时前",
-    "link": "https://finnhub.io/api/news?id=329813a33d0692f9a8f680fe1a51613920ffbc804493b986bfbeaa42bc333794"
+    "title": "[阿里巴巴] No “Supply Agreements With Customers in China,” Says Micron’s CEO. Chi",
+    "excerpt": "Key TakeawaysMicron CEO Sanjay Mehrotra told CNBC that Micron has no supply agreements with customers in China. A day earlier, Alibaba and other Chine",
+    "author": "Yahoo",
+    "popularity": "🔥 11小时前",
+    "link": "https://finnhub.io/api/news?id=548b36b6f81a2b48275167c4d719910c7c88931a98fb68c2bd8166041f0a1d48"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【东北证券】予乐鑫科技“增持”评级，MiniHub完善中枢方案，P4拓展端侧AI应用",
+    "excerpt": "东北证券研报指出，乐鑫科技MiniHub完善中枢方案，P4拓展端侧AI应用。12月8日，乐鑫科技在官方开发者平台介绍MiniHub智能家居中枢方案，可在本地实现不同品牌设备的统一控制与自动化联动，并支持语音、显示等交互功能扩展。MiniHu",
+    "author": "东北证券",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,东北证券.html"
   },
   {
     "source": "NIO·WSB",
-    "title": "[蔚来汽车] Nio's Cheapest Electric Vehicle Is Doing Something Unexpected -- and I",
-    "excerpt": "Nio faces a conundrum in increasing sales through sub-brands without watering down its premium namesake brand -- which is what makes Firefly's recent ",
+    "title": "[蔚来汽车] Goodyear and NIO Bring Intelligent Tire Technology to Assist Drivers i",
+    "excerpt": "The Goodyear Tire & Rubber Company (NASDAQ: GT) today announced its collaboration with NIO, a premier Chinese manufacturer, to bring Goodyear SightLin",
     "author": "Yahoo",
-    "popularity": "🔥 1天前",
-    "link": "https://finnhub.io/api/news?id=2625245a87c54496db2bc0feaf8b777c0eea384b12d28cee0777f5e14f08355c"
+    "popularity": "🔥 14小时前",
+    "link": "https://finnhub.io/api/news?id=fe629b628715d2636a89412ec1084232f7a2f4d598d79febe6c01ecb924d2b1e"
   },
   {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Is SPUS Worth Buying After A 10% Drop?",
-    "excerpt": "The SP Funds S&P 500 Sharia Industry Exclusions ETF (SPUS) closed at $54.70 on December 18, about 10.5% below its high of the past year, set in early ",
+    "title": "[特斯拉] Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
+    "excerpt": "A faster ride in an electric air taxi could be big business. But is it big enough for Archer shareholders to make 100 times their money?",
     "author": "Yahoo",
-    "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=42e0eb1b49b063d18663b65535aca806b29815be5814738e42a478b97ae643af"
+    "popularity": "🔥 6小时前",
+    "link": "https://finnhub.io/api/news?id=888dcddc40509b74a9cbc8b09b3427634d2a562840a74338403bbbea86298604"
   },
   {
     "source": "BIDU·雪球",
-    "title": "[百度] 'Nvidia is making AI cloud providers police their customers’ customer,",
-    "excerpt": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-    "author": "Benzinga",
-    "popularity": "🔥 3天前",
-    "link": "https://finnhub.io/api/news?id=1aefba3905925594059cebcd9ffecc59dbc918b60a41d825e1a1225908636d58"
+    "title": "[百度] Baidu: Its Market Cap Barely Covers The Net Cash, Let Alone The Busine",
+    "excerpt": "Baidu: Its Market Cap Barely Covers The Net Cash, Let Alone The Business",
+    "author": "SeekingAlpha",
+    "popularity": "🔥 19小时前",
+    "link": "https://finnhub.io/api/news?id=1985ad7bb7706a882248b60df7e479b52b15fd331a035312e08daa60732016c9"
   }
 ]
