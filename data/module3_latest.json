@@ -1,43 +1,67 @@
 [
   {
     "source": "NVDA·Reddit",
-    "title": "[英伟达] The S&P 500 Growth Index Just Changed Its Rules. Here's What That Mean",
-    "excerpt": "The rules that pick the stocks in your growth fund are not necessarily the ones that built its track record. That matters when you compare funds.",
+    "title": "[英伟达] Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer ",
+    "excerpt": "Investors shouldn't miss this rapidly growing Nvidia business that could become significantly larger in the long run.",
     "author": "Yahoo",
     "popularity": "🔥 1小时前",
-    "link": "https://finnhub.io/api/news?id=da71845b32691b1d258425a989639a2e2e23f985dfa24796309604da3e68c7fb"
+    "link": "https://finnhub.io/api/news?id=bf9f6a5a3d7921bbd486d541e53228343bbca1035bd1eca91713364e1756515d"
   },
   {
     "source": "东财股吧",
-    "title": "【国家医保局】2027年1月1日后回输CAR-T 即可报销",
-    "excerpt": "新版医保目录纳入一款原价129万元的细胞治疗类药品CAR-T，符合条件的患者自付费用有望降至10万元以内。不少患者关心，如果现在已经完成单采，或是在2026年底前完成单采，能否享受医保报销？在今天国务院新闻办举行的国务院政策例行吹风会上，国",
-    "author": "国家医保局",
+    "title": "【美学者警告】美国下一届政府届时或发现，美国电动汽车技术落后中国十年",
+    "excerpt": "据美国彭博社21日报道，美国乔治城大学能源与环境学教授乔安娜·刘易斯认为，随着特朗普政府大幅逆转气候政策，美国未来可能不得不寻求与中国开展清洁能源技术合作。刘易斯设想，假如下届美国总统大选由民主党人胜出，新政府届时可能会发现，美国的电动汽车",
+    "author": "美学者警告",
     "popularity": "📢 今日",
-    "link": "https://guba.eastmoney.com/list,国家医保局.html"
+    "link": "https://guba.eastmoney.com/list,美学者警告.html"
   },
   {
     "source": "BABA·雪球",
     "title": "[阿里巴巴] Nvidia stumbled in China; now Intel wants its spot",
     "excerpt": "Intel already has big buyers interested. One production figure shows how hard the job could be to fill.",
     "author": "Yahoo",
-    "popularity": "🔥 4小时前",
+    "popularity": "🔥 8小时前",
     "link": "https://finnhub.io/api/news?id=8e7fa11771ae95f17df53455f40032df036d2c4d18679e8c5bd6a978525ad5d0"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【星湖科技】子公司伊品生物拟向黑龙江生物增资2.95亿元",
+    "excerpt": "星湖科技公告，公司第十一届董事会第二十五次会议审议通过了《关于向子公司黑龙江伊品生物科技有限公司增资的议案》。公司控股子公司宁夏伊品生物科技股份有限公司（伊品生物）拟以现金方式向其全资子公司黑龙江伊品生物科技有限公司增资2.95亿元，旨在充",
+    "author": "星湖科技",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,星湖科技.html"
   },
   {
     "source": "NIO·WSB",
     "title": "[蔚来汽车] Asian Equities Traded in the US as American Depositary Receipts Softer",
     "excerpt": "Asian equities traded in the US as American depositary receipts were lower on Wednesday morning, she",
     "author": "Yahoo",
-    "popularity": "🔥 15小时前",
+    "popularity": "🔥 19小时前",
     "link": "https://finnhub.io/api/news?id=3b04109875db8740ca39e1b6739cac48e3e35e4aa29460c82a4f944177ec96b0"
   },
   {
+    "source": "东财股吧",
+    "title": "【万辰集团】涉嫌信披违法违规 收到行政处罚事先告知书",
+    "excerpt": "万辰集团公告称，公司及相关当事人收到福建证监局下发的《行政处罚事先告知书》。经查，公司涉嫌两项信披违法违规：一是2024年与关联法人江苏含羞草的关联交易超预计金额1.31亿元，占2023年末经审计净资产18.89%，未及时披露；二是2024",
+    "author": "万辰集团",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,万辰集团.html"
+  },
+  {
     "source": "TSLA·Reddit",
-    "title": "[特斯拉] Rivian Reports Fourth-Quarter Deliveries in Early January. Here's the ",
-    "excerpt": "Rivian's new model is selling well, but a lot is riding on the R2's success.",
+    "title": "[特斯拉] AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over ",
+    "excerpt": "The trio’s net worth increased about 50% each in 2026, according to Bloomberg.",
     "author": "Yahoo",
-    "popularity": "🔥 3小时前",
-    "link": "https://finnhub.io/api/news?id=6127d6ef700a89153060972655f0f605005b023d98af1358542ba6a0772d6bd3"
+    "popularity": "🔥 4小时前",
+    "link": "https://finnhub.io/api/news?id=2fa2fc04508610c1f1851bc5e4f7b7eaa072374951d9c6cda82959da43b75b72"
+  },
+  {
+    "source": "东财股吧",
+    "title": "【石药景峰】拟5000万元-1亿元回购股份用于股权激励",
+    "excerpt": "石药景峰公告称，公司拟以集中竞价方式回购A股股份，用于员工持股计划或股权激励。回购资金总额不低于5000万元（含）且不超过1亿元（含），回购价格不超过6.92元/股（含）。按回购价格上限测算，预计回购股份数量约为722.54万股至1445.",
+    "author": "石药景峰",
+    "popularity": "📢 今日",
+    "link": "https://guba.eastmoney.com/list,石药景峰.html"
   },
   {
     "source": "BIDU·雪球",
