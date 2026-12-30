@@ -1,90 +1,106 @@
 [
   {
-    "sector": "金融",
-    "title": "继峰股份：控股股东解除质押1800万股股份",
-    "summary": "继峰股份公告称，公司于2026年12月30日收到控股股东继弘集团通知，继弘集团将其质押给中国农业银行股份有限公司宁波北仑分行的1800.00万股无限售条件流通股办理了解除质押手续，解质时间为2026年12月29日。本次解质股份占继弘集团所持",
-    "source": "新浪财经",
-    "time": "今日",
-    "link": "https://finance.sina.com.cn/"
-  },
-  {
-    "sector": "科技",
-    "title": "【工业和信息化部等七部门印发《推动大中小企业协同融通发展三年行动计划（2027—2029年）》的通知",
-    "summary": "】工业和信息化部等七部门关于印发《推动大中小企业协同融通发展三年行动计划（2027—2029年）》的通知。到2029年，分行业分领域推动建成一批以产业链生态建设为驱动、以数据要素赋能为核心的产业数字化平台，大中小企业融通对接渠道更加顺畅、智",
+    "sector": "综合",
+    "title": "伊朗：东西部边境口岸全面正常运营 陆路贸易显著增长",
+    "summary": "据伊朗消息，伊朗东部和西部所有边境口岸均正常运营。伊朗国家边境事务委员会会议提交的一份报告显示，伊朗通过铁路和公路运输的进出口量显著增长，港口货物吞吐量有所增加，东部和西部所有边境口岸均处于运营状态。报告还指出，北部港口货物吞吐量占全国港口",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
     "sector": "综合",
-    "title": "上期能源：《上海国际能源交易中心交易细则》《上海国际能源交易中心结算细则》《上海国际能源交易中心风险",
-    "summary": "控制管理细则》（修订案）经上海国际能源交易中心董事会审议通过，并已报告中国证监会，现予以发布，自2027年1月1日起实施。",
+    "title": "辉瑞印度表示，其商品及服务税上诉因程序性理由被驳回。",
+    "summary": "辉瑞印度表示，其商品及服务税上诉因程序性理由被驳回。",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
     "sector": "综合",
-    "title": "上海国际能源交易中心发布关于就期货公司从事期货做市交易和衍生品对冲交易业务修订《上海国际能源交易中心",
-    "summary": "交易细则》等相关业务规则的公告。",
+    "title": "海南矿业：拟以5000万元至1亿元回购股份用于股权激励",
+    "summary": "海南矿业公告，公司第六届董事会第十七次会议审议通过以集中竞价交易方式回购股份方案，拟使用自有资金或自筹资金回购公司部分股份，回购资金总额不低于5000万元（含）且不超过1亿元（含），回购价格不超过10.71元/股（含），拟回购数量466.8",
+    "source": "新浪财经",
+    "time": "今日",
+    "link": "https://finance.sina.com.cn/"
+  },
+  {
+    "sector": "综合",
+    "title": "海南矿业：终止发行股份及支付现金购买丰瑞氟业69.90%股权事项",
+    "summary": "海南矿业公告，公司原拟通过发行股份及支付现金方式向王中喜、王琛和上海柏帝投资管理有限公司购买其合计持有的洛阳丰瑞氟业有限公司69.90%股权，交易价格13.43亿元，并拟向不超过35名特定投资者发行股份募集配套资金。鉴于本次交易未获得上交所",
+    "source": "新浪财经",
+    "time": "今日",
+    "link": "https://finance.sina.com.cn/"
+  },
+  {
+    "sector": "综合",
+    "title": "巴西11月份名义预算赤字为1134亿雷亚尔。",
+    "summary": "巴西11月份名义预算赤字为1134亿雷亚尔。",
+    "source": "新浪财经",
+    "time": "今日",
+    "link": "https://finance.sina.com.cn/"
+  },
+  {
+    "sector": "综合",
+    "title": "11 月份巴西净债务占 GDP 的 69.6%。",
+    "summary": "11 月份巴西净债务占 GDP 的 69.6%。",
+    "source": "新浪财经",
+    "time": "今日",
+    "link": "https://finance.sina.com.cn/"
+  },
+  {
+    "sector": "政策",
+    "title": "印度10年期基准政府债券收益率收于7.2707%；前一交易日收盘报7.3025%。",
+    "summary": "印度10年期基准政府债券收益率收于7.2707%；前一交易日收盘报7.3025%。",
+    "source": "新浪财经",
+    "time": "今日",
+    "link": "https://finance.sina.com.cn/"
+  },
+  {
+    "sector": "综合",
+    "title": "汇通集团：将回购注销6.16万股限制性股票",
+    "summary": "汇通集团公告称，因部分激励对象离职，公司将以2.222元/股的价格，回购注销2025年限制性股票激励计划涉及的61600股尚未解除限售的限制性股票，占公司回购前总股本的0.0131%，预计2027年1月5日完成注销。本次回购注销完成后，剩余",
+    "source": "新浪财经",
+    "time": "今日",
+    "link": "https://finance.sina.com.cn/"
+  },
+  {
+    "sector": "综合",
+    "title": "新钢股份：拟1亿元-2亿元回购股份用于注销",
+    "summary": "新钢股份公告称，公司拟以自有及自筹资金通过集中竞价交易方式回购A股股份，回购金额不低于1亿元（含）、不高于2亿元（含），回购价格不超过3.63元/股，按价格上限测算对应回购股份数量为2754万股至5510万股，占总股本比例0.87%至1.7",
+    "source": "新浪财经",
+    "time": "今日",
+    "link": "https://finance.sina.com.cn/"
+  },
+  {
+    "sector": "政策",
+    "title": "李强签署国务院令 公布《中华人民共和国反间谍法实施条例》",
+    "summary": "国务院总理李强日前签署国务院令，公布《中华人民共和国反间谍法实施条例》（以下简称《条例》），自2027年2月1日起施行。《条例》共6章46条，主要规定了以下内容。一是明确总体要求。规定反间谍工作坚持党中央集中统一领导，坚持总体国家安全观，实",
     "source": "新浪财经",
     "time": "今日",
     "link": "https://finance.sina.com.cn/"
   },
   {
     "sector": "人工智能",
-    "title": "韩国拟2027年向企业分配3.3万枚GPU，并下调中小企业和初创企业使用费",
-    "summary": "韩国科技信息通信部周三表示，韩国明年将向本土企业分配33000枚图形处理器（GPU），约为今年分配量的3.7倍，以支持人工智能（AI）的发展及各行业对AI技术的应用。根据该计划，政府将把面向中小企业和初创企业的GPU使用费下调约38%，并将",
-    "source": "新浪财经",
-    "time": "今日",
-    "link": "https://finance.sina.com.cn/"
+    "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters",
+    "summary": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel  Reuters",
+    "source": "Reuters",
+    "time": "1小时前",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5"
   },
   {
-    "sector": "综合",
-    "title": "上海：推进万兆光网规模部署，加快50G-PON进园区、进企业、进家庭",
-    "summary": "上海市印发新型信息基础设施高质量发展行动方案（2027-2030年）。其中指出，做强万兆接入网络。做深做广5G-A 3CC网络，实现室外热点连续覆盖、室内深度覆盖，基站规模突破3万个。推进万兆光网规模部署，加快50G-PON进园区、进企业、",
-    "source": "新浪财经",
-    "time": "今日",
-    "link": "https://finance.sina.com.cn/"
-  },
-  {
-    "sector": "综合",
-    "title": "乌国家电力公司：俄军袭击导致乌克兰大范围停电",
-    "summary": "乌克兰国家电力公司12月30日通报，俄军当天凌晨发动的袭击造成乌克兰大范围停电。基辅市以及基辅州、尼古拉耶夫州、敖德萨州、基洛沃格勒州、扎波罗热州、第聂伯罗彼得罗夫斯克州、哈尔科夫州、波尔塔瓦州和苏梅州均实施紧急停电措施。电力维修人员正在受",
-    "source": "新浪财经",
-    "time": "今日",
-    "link": "https://finance.sina.com.cn/"
-  },
-  {
-    "sector": "金融",
-    "title": "政策面暖风频吹，质量主动ETF华夏（581030）放量上涨获资金青睐",
-    "summary": "12月30日，质量主动ETF华夏（581030）放量大涨1.48%，成交额1.42亿元。资金流向方面，昨日获1622万元净申购，近五日获得7928万元净申购。最新规模11亿元。产品策略上，质量主动ETF华夏（581030）核心是经过“资本周",
-    "source": "新浪财经",
-    "time": "今日",
-    "link": "https://finance.sina.com.cn/"
-  },
-  {
-    "sector": "综合",
-    "title": "润丰股份：控股股东解除质押2.20%公司股份",
-    "summary": "润丰股份公告称，公司于2026年12月29日收到控股股东润源投资通知，其持有的公司803.21万股股份已办理完成解除质押手续，占其所持股份比例5.38%，占公司总股本比例2.20%，质权人为华能贵诚信托有限公司。本次解除质押后，润源投资及其",
-    "source": "新浪财经",
-    "time": "今日",
-    "link": "https://finance.sina.com.cn/"
-  },
-  {
-    "sector": "综合",
-    "title": "友讯达：收到南方电网计量设备招标项目中标通知书",
-    "summary": "友讯达公告称，公司收到南方电网供应链集团有限公司发来的《中标通知书》，中标南方电网公司2026年计量设备第一批框架招标项目，中标金额约2.99亿元，占公司2025年经审计营业收入的37.51%。本次中标将对公司2027年经营工作和经营业绩产",
-    "source": "新浪财经",
-    "time": "今日",
-    "link": "https://finance.sina.com.cn/"
+    "sector": "海外市场",
+    "title": "German police suspect blast that killed eight was deliberate - Reuters",
+    "summary": "German police suspect blast that killed eight was deliberate  Reuters",
+    "source": "Reuters",
+    "time": "4小时前",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5"
   },
   {
     "sector": "人工智能",
     "title": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
     "summary": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions  Reuters",
     "source": "Reuters",
-    "time": "57分钟前",
+    "time": "4小时前",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5"
   },
   {
@@ -92,31 +108,15 @@
     "title": "Indian shares gain as oil prices ease - Reuters",
     "summary": "Indian shares gain as oil prices ease  Reuters",
     "source": "Reuters",
-    "time": "3小时前",
+    "time": "7小时前",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5"
-  },
-  {
-    "sector": "海外市场",
-    "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, source",
-    "summary": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say  Reuters",
-    "source": "Reuters",
-    "time": "4小时前",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5"
   },
   {
     "sector": "人工智能",
     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
     "summary": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports  Reuters",
     "source": "Reuters",
-    "time": "4小时前",
+    "time": "7小时前",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5"
-  },
-  {
-    "sector": "人工智能",
-    "title": "China holds naval, air patrols around disputed Scarborough Shoal - Reuters",
-    "summary": "China holds naval, air patrols around disputed Scarborough Shoal  Reuters",
-    "source": "Reuters",
-    "time": "5小时前",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVULXVob2RxczYwV25XLXJfQVFOek1QLWU1b3YxenJ0MENJbV9IeDRlVnMxQmx6MWNMNFNiSlVVQU5UY2Q0RXdqZmR0LXJXYjd2SW5zNmgwenRyd0NUVnB1SmFxajBpWXpkSTBYN1BuY00wVWlQSlFJWExPYmlXZ2FnaTFKdDdIUTJYMXFvZkRCcWwxbG9lcTRaRmthTVhHRXVnUThEdDVITjR1SUFTUg?oc=5"
   }
 ]
